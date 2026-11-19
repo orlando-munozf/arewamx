@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>FOX Training · arewá</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="FOX Training: entrenamiento comercial consultivo de 4 semanas para equipos de 5 a 12 asesores. Roleplays, simulaciones y el modelo de objeciones 3M.">
+<meta name="description" content="FOX Training: formación comercial con el modelo SET de arewá (Sistema, Energía y Técnica). 12 módulos, programa completo o a la medida, para equipos de 5 a 12 asesores.">
 <link rel="canonical" href="https://arewamx.com/programas/fox-training">
 <meta property="og:type" content="website">
 <meta property="og:title" content="FOX Training · arewá">
-<meta property="og:description" content="FOX Training: entrenamiento comercial consultivo de 4 semanas para equipos de 5 a 12 asesores. Roleplays, simulaciones y el modelo de objeciones 3M.">
+<meta property="og:description" content="FOX Training: formación comercial con el modelo SET de arewá (Sistema, Energía y Técnica). 12 módulos, programa completo o a la medida, para equipos de 5 a 12 asesores.">
 <meta property="og:url" content="https://arewamx.com/programas/fox-training">
 <meta property="og:image" content="https://arewamx.com/assets/hero-bg.jpg">
 <meta name="theme-color" content="#111110">
@@ -1063,10 +1063,13 @@ details.more > ol,details.more > ul{animation:rise .35s var(--ease) both}
 .res-link{font-size:14.5px}
 .sx-again{align-self:flex-start;background:none;border:0;padding:0;font:600 14px var(--f);color:var(--muted);text-decoration:underline;cursor:pointer}
 
+.i-bolt .bolt-f{opacity:.18;animation:flick 3s ease-in-out infinite}
+.i-bolt .spark{opacity:0;animation:flick 3s ease-in-out infinite}
+@keyframes flick{0%,100%{opacity:.18}40%{opacity:.18}46%{opacity:1}50%{opacity:.35}54%{opacity:1}80%{opacity:1}}
 /* Banda en FOX */
 .scan-band{background:var(--cream);padding-block:clamp(40px,5vw,60px);border-bottom:1px solid var(--rule)}
 .sb-in{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:clamp(20px,4vw,48px);align-items:center}
-.sb-icons{display:grid;grid-template-columns:repeat(5,44px);gap:12px;color:var(--ink)}
+.sb-icons{display:grid;grid-template-columns:repeat(3,44px);gap:12px;color:var(--ink)}
 .sb-icons .sx-ico{width:44px;height:44px}
 .sb-copy{display:flex;flex-direction:column;gap:8px;min-width:0}
 .sb-copy h2{font-size:clamp(24px,2.6vw,32px);font-weight:800;letter-spacing:-.03em;line-height:1.1}
@@ -1086,11 +1089,94 @@ details.more > ol,details.more > ul{animation:rise .35s var(--ease) both}
   .sx-row{gap:10px}
   .sx-row li{width:58px;font-size:10.5px}
   .sx-row .sx-ico{width:40px;height:40px}
-  .sb-icons{grid-template-columns:repeat(5,36px);gap:10px}
+  .sb-icons{grid-template-columns:repeat(3,36px);gap:10px}
   .sb-icons .sx-ico{width:36px;height:36px}
   .mrow{grid-template-columns:36px minmax(0,1fr)}
   .mrow .st{grid-column:2;justify-self:start}
   .mrow .sx-ico{width:34px;height:34px}
+}
+
+/* v7: FOX con modelo SET, módulos, EVA y testimonio */
+.fx-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:44px}
+.fx-card{background:var(--black-2);border:1px solid var(--rule-dark);border-radius:var(--r);padding:22px 20px 10px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.fx-h{display:flex;align-items:center;gap:14px}
+.fx-h .sx-ico{width:52px;height:52px;color:var(--white)}
+.fx-h small{display:block;font-size:11px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--yellow)}
+.fx-h h3{font-size:clamp(24px,2.4vw,28px);font-weight:800;letter-spacing:-.03em;line-height:1.1}
+.fx-tl{font-size:15.5px;font-weight:600;color:#E8E4DC}
+.fx-mods{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule-dark)}
+.fx-mods li{display:grid;grid-template-columns:30px minmax(0,1fr);gap:2px 10px;padding:12px 0;border-bottom:1px solid var(--rule-dark)}
+.fx-mods li:last-child{border-bottom:0}
+.fx-mods .n{grid-row:span 2;font-size:13px;font-weight:800;color:var(--yellow);font-variant-numeric:tabular-nums;padding-top:2px}
+.fx-mods b{font-size:15px;font-weight:700;line-height:1.35;color:var(--white)}
+.fx-mods .d{font-size:13.5px;line-height:1.45;color:var(--muted-dark)}
+.fx-anchor{font-family:var(--serif);font-style:italic;font-size:clamp(24px,2.8vw,36px);line-height:1.2;color:var(--yellow);text-align:center;margin-top:clamp(32px,4vw,48px);text-wrap:balance}
+.fx-nofit{display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:1.45;color:var(--ink-2)}
+.fx-nofit i{flex:none;width:22px;height:22px;border-radius:50%;background:var(--red-soft);color:var(--red-ink);display:flex;align-items:center;justify-content:center;margin-top:-1px}
+.fx-nofit i svg{width:11px;height:11px}
+.fx-sm{font-size:14.5px;line-height:1.5;color:var(--ink-2)}
+.fx-sm-link{align-self:flex-start;font-size:14.5px}
+.fx-bar{margin-top:40px}
+.fx-bar-l{font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.fx-track{display:flex;height:52px;border-radius:12px;overflow:hidden}
+.fx-track div{display:flex;align-items:center;gap:10px;padding:0 18px;white-space:nowrap;min-width:0;transform-origin:left}
+.fx-track b{font-size:20px;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.fx-track span{font-size:14px;font-weight:600;overflow:hidden;text-overflow:ellipsis}
+.fx-track .h{flex:70;background:var(--ink);color:var(--white)}
+.fx-track .e{flex:30;background:var(--yellow);color:var(--ink)}
+.fx-evag{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px}
+.fx-ev{background:var(--white);border-radius:var(--r);padding:22px 20px 24px;box-shadow:inset 0 0 0 1px var(--rule);display:flex;flex-direction:column;gap:6px;min-width:0}
+.fx-ev.e{box-shadow:inset 0 4px 0 var(--yellow),inset 0 0 0 1px var(--rule)}
+.fx-ev small{font-size:11px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+.fx-ev b{font-size:42px;font-weight:800;letter-spacing:-.04em;line-height:1.05;font-variant-numeric:tabular-nums}
+.fx-ev b em{font-style:normal;font-size:14px;font-weight:600;letter-spacing:0;color:var(--muted);margin-left:6px}
+.fx-ev p{font-size:15px;line-height:1.5;color:var(--ink-2)}
+.fx-note{display:flex;gap:14px;align-items:center;margin-top:14px;background:var(--black);color:var(--white);border-radius:var(--r);padding:16px 20px}
+.fx-note i{flex:none;width:42px;height:42px;border-radius:50%;background:var(--yellow);color:var(--black);display:flex;align-items:center;justify-content:center}
+.fx-note i svg{width:20px;height:20px}
+.fx-note p{font-size:16px;font-weight:600;line-height:1.45}
+.fx-tsec{background:var(--cream);border-top:1px solid var(--rule)}
+.fx-tst{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(16px,3vw,32px);margin-top:40px;align-items:center}
+.fx-vid{position:relative;aspect-ratio:16/9;border-radius:var(--r);overflow:hidden;background-color:var(--black);background-image:linear-gradient(0deg,rgba(17,17,16,.88) 0%,rgba(17,17,16,.2) 55%,rgba(17,17,16,.35) 100%),url("https://i.ytimg.com/vi/26t1vfX0MBo/hqdefault.jpg"),repeating-radial-gradient(circle at 50% 46%,transparent 0 44px,var(--rule-dark) 44px 45px);background-size:cover,cover,auto;background-position:center;box-shadow:0 30px 60px -40px var(--shadow)}
+.fx-vbtn{position:absolute;inset:0;display:block;color:var(--white);text-decoration:none}
+.fx-play{position:absolute;left:50%;top:46%;width:84px;height:84px;margin:-42px 0 0 -42px;border-radius:50%;background:var(--yellow);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 10px rgba(255,207,0,.18);transition:transform .3s var(--ease),box-shadow .3s ease}
+.fx-play svg{width:30px;height:30px;fill:var(--black);margin-left:5px}
+.fx-vbtn:hover .fx-play{transform:scale(1.07);box-shadow:0 0 0 16px rgba(255,207,0,.16)}
+.fx-vt{position:absolute;left:22px;right:22px;bottom:18px;display:flex;flex-direction:column;gap:2px}
+.fx-vt b{font-size:clamp(17px,1.8vw,21px);font-weight:700}
+.fx-vt span{font-size:13px;color:var(--muted-dark)}
+.fx-vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.fx-fac{display:grid;grid-template-columns:120px minmax(0,1fr);gap:20px;align-items:center;background:var(--paper);border-radius:var(--r);padding:18px;box-shadow:inset 0 0 0 1px var(--rule)}
+.fx-fac img{width:120px;height:150px;object-fit:cover;object-position:center 18%;border-radius:10px}
+.fx-fac small{display:block;font-size:11px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+.fx-fac b{display:block;font-size:21px;font-weight:800;letter-spacing:-.02em;margin:2px 0 6px}
+.fx-fac p{font-size:14.5px;line-height:1.55;color:var(--ink-2)}
+.o-card.price .pr .fx-from{font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.o-card.price .pr-per{font-size:14px;line-height:1.5;margin-top:4px}
+.o-card.price .pr-unit{font-size:14.5px;line-height:1.4}
+@supports (animation-timeline:view()){
+  .fx-track div{animation:growX linear both;animation-timeline:view();animation-range:entry 30% cover 40%}
+  .fx-track .e{animation-range:entry 45% cover 48%}
+}
+@media (max-width:980px){
+  .fx-grid{grid-template-columns:minmax(0,1fr)}
+  .fx-evag{grid-template-columns:minmax(0,1fr)}
+  .fx-tst{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:640px){
+  .fx-track{height:46px}
+  .fx-track div{padding:0 12px;gap:6px}
+  .fx-track b{font-size:17px}
+  .fx-track .e span{display:none}
+  .fx-ev b{font-size:36px}
+  .fx-fac{grid-template-columns:92px minmax(0,1fr);gap:14px;padding:14px}
+  .fx-fac img{width:92px;height:116px}
+  .fx-fac b{font-size:18px}
+  .fx-play{width:68px;height:68px;margin:-34px 0 0 -34px}
+  .fx-play svg{width:24px;height:24px}
+  .fx-vt{left:16px;bottom:14px}
+  .fx-note{align-items:flex-start;padding:16px}
+  .fx-note p{font-size:15px}
 }
 
 </style>
@@ -1116,14 +1202,14 @@ details.more > ol,details.more > ul{animation:rise .35s var(--ease) both}
     <div class="wrap">
       <p class="crumbs ld"><a href="../index.html#programas">Programas</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg> FOX Training</p>
       <div class="hero-copy">
-        <p class="cat-tag ld" style="--d:60ms">Método de venta consultiva</p>
+        <p class="cat-tag ld" style="--d:60ms">Formación comercial · Modelo SET</p>
         <h1><span class="w"><span style="--i:0">FOX</span></span> <span class="w"><span style="--i:1">Training</span></span></h1>
         
         <p class="prob-line ld" style="--d:420ms"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></i>Tus ventas dependen de dos o tres estrellas y de ti.</p>
         <p class="concept ld" style="--d:520ms">No es un curso de ventas. Es un método que tu equipo replica.</p>
-        <ul class="specs ld" style="--d:600ms" aria-label="Formato"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>4 semanas</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg>8 sesiones de 2 h</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="7" r="3"/><circle cx="5" cy="9.5" r="2.2"/><circle cx="19" cy="9.5" r="2.2"/><path d="M7.5 20a4.5 4.5 0 0 1 9 0M1.5 19a3.5 3.5 0 0 1 4.6-3.3M22.5 19a3.5 3.5 0 0 0-4.6-3.3"/></svg>8 asesores, hasta 12</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Presencial</li></ul>
+        <ul class="specs ld" style="--d:600ms" aria-label="Formato"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg>Programa completo o a la medida</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="7" r="3"/><circle cx="5" cy="9.5" r="2.2"/><circle cx="19" cy="9.5" r="2.2"/><path d="M7.5 20a4.5 4.5 0 0 1 9 0M1.5 19a3.5 3.5 0 0 1 4.6-3.3M22.5 19a3.5 3.5 0 0 0-4.6-3.3"/></svg>De 5 a 12 asesores</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Presencial</li></ul>
         <div class="hero-cta ld" style="--d:680ms">
-          <a class="btn btn-y" href="../contacto.html#fox-training">Descubre dónde se pierden tus ventas <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn-y" href="scanner-ventas.html">Descubre dónde se pierden tus ventas <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           <a class="btn btn-ghost" href="#oferta"><span class="ring"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span>Ver la oferta completa</a>
         </div>
       </div>
@@ -1144,11 +1230,42 @@ details.more > ol,details.more > ul{animation:rise .35s var(--ease) both}
     </div>
   </section>
 
+  <section class="dark fx-set" id="modelo">
+    <div class="wrap">
+      <div class="sec-head rv"><p class="label">Modelo SET · 12 módulos</p><h2>FOX entrena las 3 stats de tu equipo comercial.</h2><p class="intro">Sistema, Energía y Técnica. Son las mismas que mide el Scanner de Ventas, y cada una se trabaja en 4 módulos.</p></div>
+      <div class="fx-grid"><article class="fx-card rv" style="--k:0"><div class="fx-h"><span class="sx-ico"><svg class="i-loop" viewBox="0 0 64 64" aria-hidden="true"><g class="arrows"><path class="ic-line" d="M51 25A20.5 20.5 0 0 0 15.5 19"/><path class="ic-line" d="M13 39a20.5 20.5 0 0 0 35.5 6"/><path class="ic-line" d="M14.5 10.5v8.5h8.5M49.5 53.5V45H41"/></g><rect class="ic-line" x="22" y="22" width="20" height="20" rx="3.5"/><path class="chk ic-line ic-ys" pathLength="1" d="M26.5 32.5l4 4 7.5-8.5"/></svg></span><div><small>Módulos 09–12</small><h3>Sistema</h3></div></div><p class="fx-tl">Lo que repite cuando nadie lo supervisa.</p><ol class="fx-mods"><li><span class="n">09</span><b>Prospección</b><span class="d">Buscar clientes nuevos todos los días, sin esperar a que lleguen.</span></li><li><span class="n">10</span><b>Seguimiento y recomendaciones</b><span class="d">Dar seguimiento a cada cliente y pedir que lo recomienden.</span></li><li><span class="n">11</span><b>Medir su propio avance</b><span class="d">Revisar cada semana lo que hizo y lo que vendió.</span></li><li><span class="n">12</span><b>Tiempo y energía</b><span class="d">Organizar la semana para rendir sin quemarse.</span></li></ol></article><article class="fx-card rv" style="--k:1"><div class="fx-h"><span class="sx-ico"><svg class="i-bolt" viewBox="0 0 64 64" aria-hidden="true"><path class="bolt-f ic-y" d="M37 5L15 36h15l-5 23 25-33H34z"/><path class="ic-line" d="M37 5L15 36h15l-5 23 25-33H34z"/><path class="ic-line ic-ys spark" d="M8 14l4 3M54 46l4 3M52 10l-3 4"/></svg></span><div><small>Módulos 01–04</small><h3>Energía</h3></div></div><p class="fx-tl">La disposición con la que vende.</p><ol class="fx-mods"><li><span class="n">01</span><b>Energía y bienestar</b><span class="d">Cómo cuidar el ánimo para vender con ganas todos los días.</span></li><li><span class="n">02</span><b>Propósito y fortalezas</b><span class="d">Para qué trabaja cada asesor y en qué es bueno por naturaleza.</span></li><li><span class="n">03</span><b>Presión y rechazo</b><span class="d">Qué hacer con el miedo, el «no» y los días malos.</span></li><li><span class="n">04</span><b>Actitud de protagonista</b><span class="d">Hacerse cargo de su resultado y hablar de dinero sin culpa.</span></li></ol></article><article class="fx-card rv" style="--k:2"><div class="fx-h"><span class="sx-ico"><svg class="i-chat" viewBox="0 0 64 64" aria-hidden="true"><path class="ic-line" d="M7 12h34v23H21l-8 7v-7H7z"/><path class="ic-line" d="M41 23h16v21h-5v7l-8-7H29v-9"/><circle class="d ic-y" cx="17" cy="23.5" r="2.8"/><circle class="d d2 ic-y" cx="24" cy="23.5" r="2.8"/><circle class="d d3 ic-y" cx="31" cy="23.5" r="2.8"/></svg></span><div><small>Módulos 05–08</small><h3>Técnica</h3></div></div><p class="fx-tl">La capacidad con la que vende.</p><ol class="fx-mods"><li><span class="n">05</span><b>Primer contacto y confianza</b><span class="d">Cómo abordar al cliente y ganarse su confianza desde el saludo.</span></li><li><span class="n">06</span><b>Conocer al cliente</b><span class="d">Preguntar para entender qué necesita y qué lo frena.</span></li><li><span class="n">07</span><b>Presentar y ofrecer todo</b><span class="d">Mostrar el valor y ofrecer todo lo que le sirve al cliente.</span></li><li><span class="n">08</span><b>Objeciones y cierre</b><span class="d">Qué responder a «está caro» o «lo voy a pensar», y cómo cerrar.</span></li></ol></article></div>
+      <p class="fx-anchor rv">La Energía impulsa. La Técnica orienta. El Sistema sostiene.</p>
+    </div>
+  </section>
+
   <section class="strip" id="detalles">
     <div class="wrap strip-grid">
-      <div class="sc rv"><div class="o-head"><span class="o-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 21a7.5 7.5 0 0 1 15 0"/></svg></span><h3>Para quién</h3></div><p class="big">Equipos de 5 a 12 asesores en agencias automotrices, ventas B2B y servicios de alto valor.</p></div>
-      <div class="sc rv" style="--k:1"><div class="o-head"><span class="o-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 6H21M9.5 12H21M9.5 18H21"/><circle cx="4.5" cy="6" r="1.6"/><circle cx="4.5" cy="12" r="1.6"/><circle cx="4.5" cy="18" r="1.6"/></svg></span><h3>Cómo</h3></div><ol class="o-steps"><li>Semana 1 · Mentalidad y autoconciencia comercial</li><li>Semana 2 · Influencia, prospección y atracción</li><li>Semana 3 · Conversación de alto valor y objeciones 3M</li><li>Semana 4 · Seguimiento y control comercial</li></ol></div>
-      <div class="sc rv" style="--k:2"><div class="o-head"><span class="o-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><h3>Detalles</h3></div><dl class="o-specs"><div><dt>Duración</dt><dd>4 semanas · 16 h</dd></div><div><dt>Sesiones</dt><dd>8 de 2 horas</dd></div><div><dt>Grupo</dt><dd>8 asesores, hasta 12</dd></div><div><dt>Modalidad</dt><dd>Presencial</dd></div></dl><div class="sess" style="--n:8" aria-hidden="true"><i class="" style="height:38%;--i:0"></i><i class="" style="height:47%;--i:1"></i><i class="" style="height:56%;--i:2"></i><i class="" style="height:65%;--i:3"></i><i class="" style="height:73%;--i:4"></i><i class="" style="height:82%;--i:5"></i><i class="" style="height:91%;--i:6"></i><i class="last" style="height:100%;--i:7"></i></div><p class="sess-cap">8 sesiones de 2 horas, dos por semana</p></div>
+      <div class="sc rv"><div class="o-head"><span class="o-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 21a7.5 7.5 0 0 1 15 0"/></svg></span><h3>Para quién</h3></div><p class="big">Equipos de 5 a 12 asesores en agencias automotrices, ventas B2B y servicios de alto valor.</p><p class="fx-nofit"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></i>No es para ti si buscas una charla motivacional de un día.</p></div>
+      <div class="sc rv" style="--k:1"><div class="o-head"><span class="o-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg></span><h3>Programa completo</h3></div><p class="big">Los 12 módulos, en orden.</p><p class="fx-sm">Para instalar el método completo en todo el equipo, del 01 al 12.</p></div>
+      <div class="sc rv" style="--k:2"><div class="o-head"><span class="o-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h9M17 6h3M4 12h3M11 12h9M4 18h11M19 18h1"/><circle cx="15" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="18" r="2"/></svg></span><h3>FOX Custom · A la medida</h3></div><p class="big">Solo los módulos que tu equipo necesita.</p><p class="fx-sm">El Scanner de Ventas te dice cuáles. Armamos el programa según tu calendario y presupuesto.</p><a class="tlink fx-sm-link" href="scanner-ventas.html">Hacer el Scanner</a></div>
+    </div>
+  </section>
+
+  <section class="paper fx-eva" id="eva">
+    <div class="wrap">
+      <div class="sec-head rv"><p class="label">Medición · EVA</p><h2>Cada asesor se evalúa al inicio y al cierre.</h2><p class="intro">Usamos EVA, nuestro evaluador de conversaciones de venta. Al terminar FOX sabes qué cambió en cada asesor, con números.</p></div>
+      <div class="fx-bar rv"><p class="fx-bar-l">100 puntos por asesor</p><div class="fx-track" role="img" aria-label="Habilidades: 70 puntos. Estado emocional: 30 puntos."><div class="h"><b>70</b><span>Habilidades</span></div><div class="e"><b>30</b><span>Estado emocional</span></div></div></div>
+      <div class="fx-evag">
+        <div class="fx-ev rv"><small>Habilidades</small><b>70<em>puntos</em></b><p>Cómo conduce la conversación de venta en 8 momentos.</p></div>
+        <div class="fx-ev e rv" style="--k:1"><small>Estado emocional</small><b>30<em>puntos</em></b><p>Cómo se proyecta y cómo maneja la presión mientras vende.</p></div>
+        <div class="fx-ev rv" style="--k:2"><small>Resultado</small><b>1–10<em>escala</em></b><p>Si la venta avanzó y cómo califica el cliente la experiencia.</p></div>
+      </div>
+      <div class="fx-note rv"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2.5L5 13.5h6L10 21.5l8-11h-6l1-8z"/></svg></i><p>El estado emocional pesa 30 de los 100 puntos. La energía de tu equipo también se mide.</p></div>
+    </div>
+  </section>
+
+  <section class="fx-tsec" id="testimonio">
+    <div class="wrap">
+      <div class="sec-head rv"><p class="label">Testimonio</p><h2>El cambio, contado por quien lo vivió.</h2></div>
+      <div class="fx-tst">
+        <div class="fx-vid rv" id="fx-vid"><a class="fx-vbtn" href="https://youtu.be/26t1vfX0MBo" target="_blank" rel="noopener" aria-label="Ver el testimonio de FOX Training en video"><span class="fx-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span><span class="fx-vt"><b>Ver el testimonio</b><span>Video · YouTube</span></span></a></div>
+        <aside class="fx-fac rv" style="--k:1"><img src="../assets/orlando.jpg" alt="Orlando Muñoz" width="900" height="1349" loading="lazy"><div><small>Quién lo imparte</small><b>Orlando Muñoz</b><p>Formado como trainer comercial de Toyota y certificado como coach de liderazgo transformacional. Ha trabajado con CdeCar, Toyota Chihuahua y Kia Chihuahua.</p></div></aside>
+      </div>
     </div>
   </section>
 
@@ -1161,19 +1278,17 @@ details.more > ol,details.more > ul{animation:rise .35s var(--ease) both}
       </div>
       <div class="deal">
         <div class="deal-main rv">
-          <div class="incl"><div class="ig"><div class="ig-h"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg></span><h3>Entrenamiento</h3></div><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>8 sesiones de entrenamiento en vivo de 2 horas</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>16 horas totales en 4 semanas</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Grupo de 8 asesores, ampliable por parejas hasta 12</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Roleplays y simulación de llamadas y WhatsApp con casos reales</li></ul></div><div class="ig"><div class="ig-h"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16"/><path d="M7 20v-5M12 20v-9M17 20V6"/><path d="M14.5 7.5L17 5l2.5 2.5"/></svg></span><h3>Medición</h3></div><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Diagnóstico del embudo, asesor por asesor</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Roleplay evaluado al inicio y al cierre</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Reporte de conversión antes y después, por asesor</li></ul></div><div class="ig"><div class="ig-h"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h6a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H3z"/><path d="M21 5h-6a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h7z"/></svg></span><h3>Herramientas</h3></div><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Manual del asesor</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Guiones comerciales</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Matriz de objeciones 3M</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Plantilla de seguimiento comercial</li></ul></div><div class="ig"><div class="ig-h"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/></svg></span><h3>Al terminar</h3></div><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Sistema de control comercial por actividades</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Acceso a los recursos FOX durante 3 meses</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Constancia de acreditación por asesor</li></ul></div></div>
-          <div class="measure"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16"/><path d="M7 20v-5M12 20v-9M17 20V6"/><path d="M14.5 7.5L17 5l2.5 2.5"/></svg></i><p><b>SI NO SE PUEDE MEDIR, NO LO VENDEMOS</b>Roleplay evaluado al inicio y al cierre, y conversión por asesor.</p></div>
+          <div class="incl"><div class="ig"><div class="ig-h"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg></span><h3>Entrenamiento</h3></div><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Sesiones presenciales en vivo</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Programa completo o los módulos que elijas</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Grupos de 5 a 12 asesores</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Roleplays y simulación de llamadas y WhatsApp con casos reales</li></ul></div><div class="ig"><div class="ig-h"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16"/><path d="M7 20v-5M12 20v-9M17 20V6"/><path d="M14.5 7.5L17 5l2.5 2.5"/></svg></span><h3>Medición</h3></div><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>EVA al inicio y al cierre, asesor por asesor</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Diagnóstico del embudo de cada asesor</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Reporte de conversión antes y después</li></ul></div><div class="ig"><div class="ig-h"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h6a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H3z"/><path d="M21 5h-6a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h7z"/></svg></span><h3>Herramientas</h3></div><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Espanta Preguntones: califica al cliente desde el primer mensaje</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Práctica de objeciones con casos reales</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Plantilla de seguimiento</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Guía de hábitos</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Guía de tiempo y energía</li></ul></div><div class="ig"><div class="ig-h"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/></svg></span><h3>Al terminar</h3></div><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Tablero semanal de actividades por asesor</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Acceso a los materiales FOX durante 3 meses</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Constancia por asesor</li></ul></div></div>
+          <div class="measure"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16"/><path d="M7 20v-5M12 20v-9M17 20V6"/><path d="M14.5 7.5L17 5l2.5 2.5"/></svg></i><p><b>SI NO SE PUEDE MEDIR, NO LO VENDEMOS</b>EVA al inicio y al cierre, y conversión por asesor.</p></div>
         </div>
         <aside class="deal-price o-card price rv" style="--k:1" aria-label="Inversión">
-          <div class="o-head"><span class="o-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><h3>Inversión</h3></div>
-          <p class="pr"><b>$45,000.00</b> MXN + IVA</p>
-          <p class="pr-unit">Grupo de 8 asesores</p>
-          <p class="pr-per">Equivale a $5,625 por asesor</p>
-          <p class="pr-extra">Ampliable por parejas hasta 12 asesores por grupo.</p>
-          <a class="btn btn-dark btn-block pr-cta" href="../contacto.html#fox-training">Descubre dónde se pierden tus ventas <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          <a class="btn btn-line btn-block pr-wa" href="https://wa.me/526142468106" data-wa="Hola, me interesa FOX Training para mi equipo." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></svg> Preguntar por WhatsApp</a>
-          <a class="pr-scan" href="scanner-ventas.html">¿No sabes si lo necesitas? Haz el Scanner de Ventas (4 min) →</a><p class="pr-terms">50% de anticipo y 50% al cierre. Viáticos fuera de Chihuahua, aparte.</p>
-          <p class="pr-diag">¿No sabes por dónde empezar? <a class="tlink" href="diagnostico-arewa.html">Empieza por el Diagnóstico</a>.</p>
+          <div class="o-head"><span class="o-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.5"/></svg></span><h3>Inversión</h3></div>
+          <p class="pr"><span class="fx-from">Desde</span><b>$30,000</b> MXN + IVA</p>
+          <p class="pr-unit">Equipo de hasta 5 asesores · 12 horas de entrenamiento</p>
+          <p class="pr-per">El precio final depende de cuántos asesores entran y de si eliges el programa completo o solo los módulos que tu equipo necesita. Te mandamos la propuesta con el número exacto.</p>
+          <a class="btn btn-dark btn-block pr-cta" href="../contacto.html#fox-training">Pide tu propuesta <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn-line btn-block pr-wa" href="https://wa.me/526142468106" data-wa="Hola Orlando, quiero una propuesta de FOX Training para mi equipo." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></svg> Preguntar por WhatsApp</a>
+          <a class="pr-scan" href="scanner-ventas.html">Haz el Scanner y descubre qué módulos necesitas →</a>
         </aside>
       </div>
     </div>
@@ -1181,8 +1296,8 @@ details.more > ol,details.more > ul{animation:rise .35s var(--ease) both}
 
   <section class="scan-band" id="scanner-ventas">
     <div class="wrap sb-in rv">
-      <div class="sb-icons" aria-hidden="true"><span class="sx-ico"><svg class="i-bulb" viewBox="0 0 64 64" aria-hidden="true"><g class="rays"><path class="ic-line ic-ys" d="M32 3v5M11 12l3.5 3.5M53 12l-3.5 3.5M4 31h5M55 31h5"/></g><path class="ic-line" d="M24 46h16M26.5 52h11M32 13a14 14 0 0 0-8 25.5c1.5 1.2 2 2.7 2 4.5h12c0-1.8.5-3.3 2-4.5A14 14 0 0 0 32 13z"/><circle class="ic-y core" cx="32" cy="27" r="5"/></svg></span><span class="sx-ico"><svg class="i-radar" viewBox="0 0 64 64" aria-hidden="true"><circle class="ic-line" cx="32" cy="32" r="25"/><circle class="ic-line soft" cx="32" cy="32" r="14"/><g class="sweep"><path class="ic-fan" d="M32 32 L32 7 A25 25 0 0 1 53.65 19.5 Z"/><path class="ic-line ic-ys" d="M32 32 L32 7"/></g><circle class="blip ic-y" cx="45" cy="22" r="3"/><circle class="blip b2 ic-y" cx="21" cy="41" r="3"/><circle class="blip b3 ic-y" cx="44" cy="44" r="2.5"/><circle class="ic-c" cx="32" cy="32" r="3"/></svg></span><span class="sx-ico"><svg class="i-chat" viewBox="0 0 64 64" aria-hidden="true"><path class="ic-line" d="M7 12h34v23H21l-8 7v-7H7z"/><path class="ic-line" d="M41 23h16v21h-5v7l-8-7H29v-9"/><circle class="d ic-y" cx="17" cy="23.5" r="2.8"/><circle class="d d2 ic-y" cx="24" cy="23.5" r="2.8"/><circle class="d d3 ic-y" cx="31" cy="23.5" r="2.8"/></svg></span><span class="sx-ico"><svg class="i-loop" viewBox="0 0 64 64" aria-hidden="true"><g class="arrows"><path class="ic-line" d="M51 25A20.5 20.5 0 0 0 15.5 19"/><path class="ic-line" d="M13 39a20.5 20.5 0 0 0 35.5 6"/><path class="ic-line" d="M14.5 10.5v8.5h8.5M49.5 53.5V45H41"/></g><rect class="ic-line" x="22" y="22" width="20" height="20" rx="3.5"/><path class="chk ic-line ic-ys" pathLength="1" d="M26.5 32.5l4 4 7.5-8.5"/></svg></span><span class="sx-ico"><svg class="i-gauge" viewBox="0 0 64 64" aria-hidden="true"><path class="ic-line" d="M9 44a23 23 0 0 1 46 0"/><path class="ic-line soft" d="M14.5 29.5l3 2M32 21v4M49.5 29.5l-3 2M11.5 38h3.5M49 38h3.5"/><g class="needle"><path class="ic-line ic-ys" d="M32 41 L32 23"/></g><circle class="ic-y" cx="32" cy="41" r="4.2"/><path class="ic-line" d="M19 52h26"/></svg></span></div>
-      <div class="sb-copy"><p class="label">Scanner de Ventas · 4 minutos</p><h2>¿No sabes si tu equipo necesita FOX?</h2><p>25 conductas, 5 ejes y un veredicto sin rodeos. Si no lo necesitas, también te lo decimos.</p></div>
+      <div class="sb-icons" aria-hidden="true"><span class="sx-ico"><svg class="i-loop" viewBox="0 0 64 64" aria-hidden="true"><g class="arrows"><path class="ic-line" d="M51 25A20.5 20.5 0 0 0 15.5 19"/><path class="ic-line" d="M13 39a20.5 20.5 0 0 0 35.5 6"/><path class="ic-line" d="M14.5 10.5v8.5h8.5M49.5 53.5V45H41"/></g><rect class="ic-line" x="22" y="22" width="20" height="20" rx="3.5"/><path class="chk ic-line ic-ys" pathLength="1" d="M26.5 32.5l4 4 7.5-8.5"/></svg></span><span class="sx-ico"><svg class="i-bolt" viewBox="0 0 64 64" aria-hidden="true"><path class="bolt-f ic-y" d="M37 5L15 36h15l-5 23 25-33H34z"/><path class="ic-line" d="M37 5L15 36h15l-5 23 25-33H34z"/><path class="ic-line ic-ys spark" d="M8 14l4 3M54 46l4 3M52 10l-3 4"/></svg></span><span class="sx-ico"><svg class="i-chat" viewBox="0 0 64 64" aria-hidden="true"><path class="ic-line" d="M7 12h34v23H21l-8 7v-7H7z"/><path class="ic-line" d="M41 23h16v21h-5v7l-8-7H29v-9"/><circle class="d ic-y" cx="17" cy="23.5" r="2.8"/><circle class="d d2 ic-y" cx="24" cy="23.5" r="2.8"/><circle class="d d3 ic-y" cx="31" cy="23.5" r="2.8"/></svg></span></div>
+      <div class="sb-copy"><p class="label">Scanner de Ventas · 5 minutos</p><h2>¿No sabes si tu equipo necesita FOX?</h2><p>24 prácticas de tu negocio y las 3 stats de tu equipo: Sistema, Energía y Técnica. Al final sabes qué módulos te convienen, o si no necesitas ninguno.</p></div>
       <a class="btn btn-dark" href="scanner-ventas.html">Hacer el Scanner <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
   </section>
@@ -1345,6 +1460,20 @@ details.more > ol,details.more > ul{animation:rise .35s var(--ease) both}
   });
 })();
 
+(function(){
+  var box = document.getElementById('fx-vid');
+  if (!box) return;
+  var a = box.querySelector('.fx-vbtn');
+  a.addEventListener('click', function(e){
+    e.preventDefault();
+    var f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/26t1vfX0MBo?autoplay=1&rel=0&playsinline=1';
+    f.title = 'Testimonio de FOX Training';
+    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    f.setAttribute('allowfullscreen', '');
+    box.replaceChild(f, a);
+  });
+})();
 </script>
 </body>
 </html>
