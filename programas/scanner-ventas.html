@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Scanner de Ventas · arewá</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Scanner de Ventas de arewá: 25 conductas y 5 ejes para saber en 4 minutos si tu equipo comercial necesita entrenamiento.">
+<meta name="description" content="Scanner de Ventas de arewá: 24 prácticas de tu negocio y las 3 stats de tu equipo comercial (Sistema, Energía y Técnica) en 5 minutos.">
 <link rel="canonical" href="https://arewamx.com/programas/scanner-ventas">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Scanner de Ventas · arewá">
-<meta property="og:description" content="Scanner de Ventas de arewá: 25 conductas y 5 ejes para saber en 4 minutos si tu equipo comercial necesita entrenamiento.">
+<meta property="og:description" content="Scanner de Ventas de arewá: 24 prácticas de tu negocio y las 3 stats de tu equipo comercial (Sistema, Energía y Técnica) en 5 minutos.">
 <meta property="og:url" content="https://arewamx.com/programas/scanner-ventas">
 <meta property="og:image" content="https://arewamx.com/assets/hero-bg.jpg">
 <meta name="theme-color" content="#111110">
@@ -1063,6 +1063,143 @@ details.more > ol,details.more > ul{animation:rise .35s var(--ease) both}
 .res-link{font-size:14.5px}
 .sx-again{align-self:flex-start;background:none;border:0;padding:0;font:600 14px var(--f);color:var(--muted);text-decoration:underline;cursor:pointer}
 
+/* Iconos del Scanner SET */
+.i-bolt .bolt-f{opacity:.18;animation:flick 3s ease-in-out infinite}
+.i-bolt .spark{opacity:0;animation:flick 3s ease-in-out infinite}
+@keyframes flick{0%,100%{opacity:.18}40%{opacity:.18}46%{opacity:1}50%{opacity:.35}54%{opacity:1}80%{opacity:1}}
+.i-zig .zz{stroke-dasharray:1;stroke-dashoffset:1;animation:zig 3.4s ease-in-out infinite}
+.i-zig .zd{opacity:0;animation:zigd 3.4s ease-in-out infinite}
+@keyframes zig{0%{stroke-dashoffset:1}60%,88%{stroke-dashoffset:0}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes zigd{0%,55%{opacity:0}62%,88%{opacity:1}100%{opacity:0}}
+.i-fuel .needle{transform-origin:32px 46px;animation:fuel 4s ease-in-out infinite}
+.i-fuel .warn{opacity:0;animation:warn 4s linear infinite}
+@keyframes fuel{0%{rotate:58deg}45%,92%{rotate:-74deg}100%{rotate:58deg}}
+@keyframes warn{0%,46%{opacity:0}50%{opacity:1}58%{opacity:.15}66%{opacity:1}74%{opacity:.15}82%,90%{opacity:1}100%{opacity:0}}
+.i-hammer .hd{stroke-width:6}
+.i-hammer .hm{transform-origin:14px 52px;animation:hmr 2.6s ease-in infinite}
+.i-hammer .screw{transform-origin:49.5px 56px;animation:scr 2.6s ease-out infinite}
+.i-hammer .spk{opacity:0;animation:spk 2.6s linear infinite}
+@keyframes hmr{0%{rotate:-14deg}12%{rotate:27deg}20%{rotate:-4deg}30%{rotate:27deg}38%{rotate:-4deg}48%{rotate:27deg}62%,100%{rotate:-14deg}}
+@keyframes scr{0%,12%{rotate:0deg}15%{rotate:-7deg}20%{rotate:0deg}30%{rotate:0deg}33%{rotate:7deg}38%,48%{rotate:0deg}51%{rotate:-9deg}58%,100%{rotate:0deg}}
+@keyframes spk{0%,11%{opacity:0}13%{opacity:1}18%,29%{opacity:0}31%{opacity:1}36%,47%{opacity:0}49%{opacity:1}56%,100%{opacity:0}}
+.i-dice .d1{transform-origin:19px 52px;animation:roll1 3.6s cubic-bezier(.3,.7,.3,1) infinite}
+.i-dice .d2{transform-origin:45px 46px;animation:roll2 3.6s cubic-bezier(.3,.7,.3,1) infinite}
+@keyframes roll1{0%{translate:-8px -22px;rotate:-160deg;opacity:0}8%{opacity:1}30%{translate:0 0;rotate:0deg}36%{translate:0 -4px;rotate:6deg}42%,88%{translate:0 0;rotate:0deg;opacity:1}100%{opacity:0}}
+@keyframes roll2{0%,6%{translate:10px -26px;rotate:170deg;opacity:0}14%{opacity:1}36%{translate:0 0;rotate:12deg}42%{translate:0 -3px;rotate:4deg}48%,88%{translate:0 0;rotate:12deg;opacity:1}100%{opacity:0}}
+.i-target .dart{opacity:0;animation:dart 4.4s cubic-bezier(.2,.8,.2,1) infinite}
+.i-target .a1{--tx:14px;--ty:-14px}
+.i-target .a2{--tx:16px;--ty:-9px;animation-delay:.35s}
+.i-target .a3{--tx:9px;--ty:-16px;animation-delay:.7s}
+@keyframes dart{0%{opacity:0;translate:var(--tx) var(--ty)}12%{opacity:1;translate:0 0}80%{opacity:1;translate:0 0}92%,100%{opacity:0;translate:0 0}}
+.i-jenga .pull{animation:pull 3.2s ease-in-out infinite}
+.i-jenga .tw{transform-origin:17px 56px;animation:wob 3.2s ease-in-out infinite}
+@keyframes pull{0%,15%{translate:0 0}55%,70%{translate:13px 0}90%,100%{translate:0 0}}
+@keyframes wob{0%,45%{rotate:0deg}55%{rotate:-2deg}62%{rotate:1.2deg}68%,100%{rotate:0deg}}
+/* Scanner SET · cuestionario */
+.sq-note{font-size:13.5px;color:var(--ink-2);background:var(--cream);border-radius:10px;padding:10px 14px;margin:-6px 0 18px}
+.sq-note b{font-weight:700}
+.opts{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end}
+.opts button{font:600 13.5px var(--f);border:1.5px solid var(--rule);background:var(--white);color:var(--ink);border-radius:999px;padding:9px 14px;min-height:42px;cursor:pointer;transition:background-color .2s ease,color .2s ease,border-color .2s ease,transform .2s var(--ease)}
+.opts button:hover{border-color:var(--ink)}
+.opts button[aria-pressed="true"]{background:var(--ink);color:var(--white);border-color:var(--ink);transform:scale(1.03)}
+.item.fq{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}
+.yn3 button[data-v="2"][aria-pressed="true"]{background:var(--ink)}
+
+/* Resultado · tarjeta "Tu equipo hoy" */
+.rcard{background:var(--black);color:var(--white);border-radius:var(--r);padding:clamp(24px,4vw,40px);display:flex;flex-direction:column;gap:22px;position:relative;overflow:hidden;isolation:isolate}
+.rcard::before{content:"";position:absolute;inset:auto -20% 55% 40%;height:120%;background:radial-gradient(closest-side,rgba(255,207,0,.16),transparent);z-index:-1;pointer-events:none}
+.rcard::after{content:"";position:absolute;left:0;right:0;bottom:0;height:5px;background:var(--yellow)}
+.rc-top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.rc-k{font-size:11px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--yellow)}
+.rc-k.k2{color:var(--muted);margin-bottom:6px}
+.rc-b{font-size:12px;font-weight:600;color:var(--muted-dark)}
+.rc-head{display:flex;gap:clamp(16px,3vw,28px);align-items:center}
+.rc-head .rc-ico{width:clamp(84px,14vw,120px);height:clamp(84px,14vw,120px);color:var(--white)}
+.rc-head h2{font-size:clamp(30px,4.6vw,52px);font-weight:800;letter-spacing:-.035em;line-height:1.02;color:var(--white)}
+.rc-head p{font-size:clamp(15.5px,1.6vw,18px);color:#DAD5CC;margin-top:8px;max-width:44ch}
+.stats{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:14px}
+.stats li{display:grid;grid-template-columns:40px 92px minmax(0,1fr) 44px auto;gap:12px;align-items:center;animation:rise .5s var(--ease) both;animation-delay:calc(.2s + var(--k) * 110ms)}
+.stats .sx-ico{width:38px;height:38px;color:var(--white)}
+.stats b{font-size:17px;font-weight:700}
+.sbar{height:10px;border-radius:5px;background:var(--rule-dark);overflow:hidden}
+.sbar i{display:block;height:100%;width:var(--p);border-radius:inherit;transform-origin:left;animation:growX .9s var(--ease) both;animation-delay:calc(.35s + var(--k) * 110ms)}
+.stats li:nth-child(1) .sbar i{--k:0}.stats li:nth-child(2) .sbar i{--k:1}.stats li:nth-child(3) .sbar i{--k:2}
+.sbar i.red{background:var(--red)}
+.sbar i.amber{background:#F5A524}
+.sbar i.green{background:#2FA36B}
+.spc{font-size:22px;font-weight:800;letter-spacing:-.02em;text-align:right;font-variant-numeric:tabular-nums}
+.seal{display:flex;gap:16px;align-items:center;padding:14px 18px;border-radius:12px;background:var(--black-2);box-shadow:inset 0 0 0 1.5px rgba(255,207,0,.55);animation:rise .5s var(--ease) both;animation-delay:.6s}
+.seal .sx-ico{width:54px;height:54px;color:var(--white)}
+.seal b{display:block;font-size:17px;font-weight:700;color:var(--white)}
+.seal span:not(.sx-ico){display:block;font-size:14px;color:var(--muted-dark);margin-top:2px}
+.rc-acts{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}
+.rc-tip{font-size:13px;color:var(--muted-dark)}
+
+/* Lo que creías y lo que salió */
+.gap-grid{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1.25fr);gap:16px;align-items:stretch}
+.g-col{border-radius:12px;padding:16px 18px;background:var(--white);box-shadow:inset 0 0 0 1px var(--rule)}
+.g-col small{display:block;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.g-col p{font-size:18px;font-weight:700;letter-spacing:-.01em;line-height:1.3}
+.g-col.hit{background:var(--black);box-shadow:none}
+.g-col.hit small{color:var(--yellow)}
+.g-col.hit p{color:var(--white)}
+.g-col.hit span{display:block;font-size:14.5px;color:#DAD5CC;margin-top:6px}
+.g-arr{align-self:center;font-size:22px;font-weight:800;color:var(--muted)}
+.g-note{font-size:15px;color:var(--ink-2);margin-top:14px}
+.g-mk{margin-top:12px;font-size:15.5px;font-weight:600;display:flex;flex-wrap:wrap;gap:6px 10px;align-items:baseline}
+.g-mk span{font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;background:var(--yellow);color:var(--black);border-radius:999px;padding:4px 10px}
+
+/* Mapa de prácticas (los 12 módulos de FOX) */
+.mg-legend{display:flex;flex-wrap:wrap;gap:6px 14px;margin:-6px 0 14px;font-size:12.5px;color:var(--ink-2)}
+.mg-legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.mg-legend .green::before{background:#2FA36B}.mg-legend .amber::before{background:#F5A524}.mg-legend .red::before{background:var(--red)}
+.mgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.mg-h{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:700;margin-bottom:8px}
+.mg-h .sx-ico{width:26px;height:26px;color:var(--ink)}
+.mg-h small{font-size:12px;font-weight:500;color:var(--muted)}
+.mg ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.mg li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:2px 8px;padding:10px 12px;border-radius:10px;border-left:4px solid;background:var(--white)}
+.mg li.green{border-color:#2FA36B}.mg li.amber{border-color:#F5A524}.mg li.red{border-color:var(--red);background:var(--red-soft)}
+.mg-n{font-size:12px;font-weight:700;color:var(--muted);grid-row:span 2}
+.mg-t{font-size:14px;font-weight:600;line-height:1.3}
+.mg-s{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.mg li.red .mg-s{color:var(--red-ink)}
+
+/* Siguiente paso */
+.route{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
+.route li{display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 14px;border-radius:12px;background:var(--white);box-shadow:inset 0 0 0 1px var(--rule);animation:rise .5s var(--ease) both;animation-delay:calc(.2s + var(--k) * 90ms)}
+.r-n{width:40px;height:40px;border-radius:10px;background:var(--yellow);color:var(--black);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:15px}
+.route b{display:block;font-size:15.5px}
+.route small{display:block;font-size:13px;color:var(--ink-2);margin-top:2px}
+.mst{font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;border-radius:999px;padding:5px 10px;white-space:nowrap}
+.mst.red{background:var(--red-soft);color:var(--red-ink)}.mst.amber{background:#FCEBC6;color:#7A4A00}.mst.green{background:#DCF1E5;color:#1D6542}
+.row3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.sq-nav .btn{white-space:nowrap}
+
+@media (max-width:980px){
+  .mgrid{grid-template-columns:minmax(0,1fr)}
+  .mg ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:640px){
+  .item.fq{grid-template-columns:minmax(0,1fr)}
+  .opts{justify-content:flex-start}
+  .yn3 button{padding:9px 8px;font-size:13px}
+  .rc-top{flex-direction:column;align-items:flex-start;gap:4px}
+  .rc-head{flex-direction:column;align-items:flex-start;gap:12px}
+  .stats li{grid-template-columns:32px minmax(0,1fr) 40px;gap:6px 10px}
+  .stats .sx-ico{width:30px;height:30px}
+  .stats .sbar{grid-column:1 / -1;grid-row:2}
+  .stats .st{display:none}
+  .gap-grid{grid-template-columns:minmax(0,1fr)}
+  .g-arr{transform:rotate(90deg);justify-self:center}
+  .mg ul{grid-template-columns:minmax(0,1fr)}
+  .row3{grid-template-columns:minmax(0,1fr)}
+  .route li{grid-template-columns:36px minmax(0,1fr)}
+  .route .mst{grid-column:2;justify-self:start}
+  .r-n{width:36px;height:36px}
+  .sq-nav .nx{display:none}
+}
+
 /* Banda en FOX */
 .scan-band{background:var(--cream);padding-block:clamp(40px,5vw,60px);border-bottom:1px solid var(--rule)}
 .sb-in{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:clamp(20px,4vw,48px);align-items:center}
@@ -1115,10 +1252,10 @@ details.more > ol,details.more > ul{animation:rise .35s var(--ease) both}
     <div class="wrap">
       <p class="crumbs ld"><a href="../index.html#programas">Programas</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg> <a href="fox-training.html">FOX Training</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg> Scanner de Ventas</p>
       <div class="hero-copy sx-copy">
-        <p class="cat-tag ld" style="--d:60ms">Scanner de Ventas · 4 minutos</p>
-        <h1><span class="w"><span style="--i:0">¿Tu</span></span> <span class="w"><span style="--i:1">equipo</span></span> <span class="w"><span style="--i:2">necesita</span></span> <span class="w"><span style="--i:3"><span class="hl-y">FOX?</span></span></span> <span class="w"><span style="--i:4">Descúbrelo</span></span> <span class="w"><span style="--i:5">en</span></span> <span class="w"><span style="--i:6">4</span></span> <span class="w"><span style="--i:7">minutos.</span></span></h1>
-        <p class="sub ld" style="--d:620ms">Marca solo lo que tu equipo hace hoy, no lo que debería hacer. Al final te decimos, sin rodeos, si necesitan entrenamiento. Y si no lo necesitan, también.</p>
-        <ul class="sx-row ld" style="--d:720ms" aria-label="Los 5 ejes que revisa"><li><span class="sx-ico"><svg class="i-bulb" viewBox="0 0 64 64" aria-hidden="true"><g class="rays"><path class="ic-line ic-ys" d="M32 3v5M11 12l3.5 3.5M53 12l-3.5 3.5M4 31h5M55 31h5"/></g><path class="ic-line" d="M24 46h16M26.5 52h11M32 13a14 14 0 0 0-8 25.5c1.5 1.2 2 2.7 2 4.5h12c0-1.8.5-3.3 2-4.5A14 14 0 0 0 32 13z"/><circle class="ic-y core" cx="32" cy="27" r="5"/></svg></span><span>Mentalidad</span></li><li><span class="sx-ico"><svg class="i-radar" viewBox="0 0 64 64" aria-hidden="true"><circle class="ic-line" cx="32" cy="32" r="25"/><circle class="ic-line soft" cx="32" cy="32" r="14"/><g class="sweep"><path class="ic-fan" d="M32 32 L32 7 A25 25 0 0 1 53.65 19.5 Z"/><path class="ic-line ic-ys" d="M32 32 L32 7"/></g><circle class="blip ic-y" cx="45" cy="22" r="3"/><circle class="blip b2 ic-y" cx="21" cy="41" r="3"/><circle class="blip b3 ic-y" cx="44" cy="44" r="2.5"/><circle class="ic-c" cx="32" cy="32" r="3"/></svg></span><span>Prospección</span></li><li><span class="sx-ico"><svg class="i-chat" viewBox="0 0 64 64" aria-hidden="true"><path class="ic-line" d="M7 12h34v23H21l-8 7v-7H7z"/><path class="ic-line" d="M41 23h16v21h-5v7l-8-7H29v-9"/><circle class="d ic-y" cx="17" cy="23.5" r="2.8"/><circle class="d d2 ic-y" cx="24" cy="23.5" r="2.8"/><circle class="d d3 ic-y" cx="31" cy="23.5" r="2.8"/></svg></span><span>Técnica de conversación</span></li><li><span class="sx-ico"><svg class="i-loop" viewBox="0 0 64 64" aria-hidden="true"><g class="arrows"><path class="ic-line" d="M51 25A20.5 20.5 0 0 0 15.5 19"/><path class="ic-line" d="M13 39a20.5 20.5 0 0 0 35.5 6"/><path class="ic-line" d="M14.5 10.5v8.5h8.5M49.5 53.5V45H41"/></g><rect class="ic-line" x="22" y="22" width="20" height="20" rx="3.5"/><path class="chk ic-line ic-ys" pathLength="1" d="M26.5 32.5l4 4 7.5-8.5"/></svg></span><span>Disciplina de seguimiento</span></li><li><span class="sx-ico"><svg class="i-gauge" viewBox="0 0 64 64" aria-hidden="true"><path class="ic-line" d="M9 44a23 23 0 0 1 46 0"/><path class="ic-line soft" d="M14.5 29.5l3 2M32 21v4M49.5 29.5l-3 2M11.5 38h3.5M49 38h3.5"/><g class="needle"><path class="ic-line ic-ys" d="M32 41 L32 23"/></g><circle class="ic-y" cx="32" cy="41" r="4.2"/><path class="ic-line" d="M19 52h26"/></svg></span><span>Herramientas y control</span></li></ul>
+        <p class="cat-tag ld" style="--d:60ms">Scanner de Ventas · 5 minutos</p>
+        <h1><span class="w"><span style="--i:0">¿Tu</span></span> <span class="w"><span style="--i:1">negocio</span></span> <span class="w"><span style="--i:2">vende</span></span> <span class="w"><span style="--i:3">con</span></span> <span class="w"><span style="--i:4"><span class="hl-y">método</span></span></span> <span class="w"><span style="--i:5">o</span></span> <span class="w"><span style="--i:6">con</span></span> <span class="w"><span style="--i:7">suerte?</span></span></h1>
+        <p class="sub ld" style="--d:620ms">Revisa 24 prácticas de tu negocio y descubre las 3 stats de tu equipo comercial. Al final te decimos qué instalar primero. Y si no necesitas nada, también.</p>
+        <ul class="sx-row ld" style="--d:720ms" aria-label="Las 3 stats que revisa"><li><span class="sx-ico"><svg class="i-loop" viewBox="0 0 64 64" aria-hidden="true"><g class="arrows"><path class="ic-line" d="M51 25A20.5 20.5 0 0 0 15.5 19"/><path class="ic-line" d="M13 39a20.5 20.5 0 0 0 35.5 6"/><path class="ic-line" d="M14.5 10.5v8.5h8.5M49.5 53.5V45H41"/></g><rect class="ic-line" x="22" y="22" width="20" height="20" rx="3.5"/><path class="chk ic-line ic-ys" pathLength="1" d="M26.5 32.5l4 4 7.5-8.5"/></svg></span><span>Sistema</span></li><li><span class="sx-ico"><svg class="i-bolt" viewBox="0 0 64 64" aria-hidden="true"><path class="bolt-f ic-y" d="M37 5L15 36h15l-5 23 25-33H34z"/><path class="ic-line" d="M37 5L15 36h15l-5 23 25-33H34z"/><path class="ic-line ic-ys spark" d="M8 14l4 3M54 46l4 3M52 10l-3 4"/></svg></span><span>Energía</span></li><li><span class="sx-ico"><svg class="i-chat" viewBox="0 0 64 64" aria-hidden="true"><path class="ic-line" d="M7 12h34v23H21l-8 7v-7H7z"/><path class="ic-line" d="M41 23h16v21h-5v7l-8-7H29v-9"/><circle class="d ic-y" cx="17" cy="23.5" r="2.8"/><circle class="d d2 ic-y" cx="24" cy="23.5" r="2.8"/><circle class="d d3 ic-y" cx="31" cy="23.5" r="2.8"/></svg></span><span>Técnica</span></li></ul>
         <div class="hero-cta ld" style="--d:820ms"><a class="btn btn-y" href="#scanner">Empezar el Scanner <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
       </div>
     </div>
@@ -1154,124 +1291,443 @@ details.more > ol,details.more > ul{animation:rise .35s var(--ease) both}
 </footer>
 <a class="float-wa" href="https://wa.me/526142468106" data-wa="Hola, quiero saber si mi equipo necesita FOX Training." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp al 614 246 8106"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></svg><span>WhatsApp</span></a>
 <script>
-var SX_AXES = [{"k": "mentalidad", "name": "Mentalidad", "line": "Cómo se paran frente a la venta, el precio y el «no».", "week": 1, "icon": "<svg class=\"i-bulb\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><g class=\"rays\"><path class=\"ic-line ic-ys\" d=\"M32 3v5M11 12l3.5 3.5M53 12l-3.5 3.5M4 31h5M55 31h5\"/></g><path class=\"ic-line\" d=\"M24 46h16M26.5 52h11M32 13a14 14 0 0 0-8 25.5c1.5 1.2 2 2.7 2 4.5h12c0-1.8.5-3.3 2-4.5A14 14 0 0 0 32 13z\"/><circle class=\"ic-y core\" cx=\"32\" cy=\"27\" r=\"5\"/></svg>"}, {"k": "prospeccion", "name": "Prospección", "line": "Si generan sus propias oportunidades o esperan a que llegue el cliente.", "week": 2, "icon": "<svg class=\"i-radar\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><circle class=\"ic-line\" cx=\"32\" cy=\"32\" r=\"25\"/><circle class=\"ic-line soft\" cx=\"32\" cy=\"32\" r=\"14\"/><g class=\"sweep\"><path class=\"ic-fan\" d=\"M32 32 L32 7 A25 25 0 0 1 53.65 19.5 Z\"/><path class=\"ic-line ic-ys\" d=\"M32 32 L32 7\"/></g><circle class=\"blip ic-y\" cx=\"45\" cy=\"22\" r=\"3\"/><circle class=\"blip b2 ic-y\" cx=\"21\" cy=\"41\" r=\"3\"/><circle class=\"blip b3 ic-y\" cx=\"44\" cy=\"44\" r=\"2.5\"/><circle class=\"ic-c\" cx=\"32\" cy=\"32\" r=\"3\"/></svg>"}, {"k": "tecnica", "name": "Técnica de conversación", "line": "Qué pasa cuando por fin están frente al cliente.", "week": 3, "icon": "<svg class=\"i-chat\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><path class=\"ic-line\" d=\"M7 12h34v23H21l-8 7v-7H7z\"/><path class=\"ic-line\" d=\"M41 23h16v21h-5v7l-8-7H29v-9\"/><circle class=\"d ic-y\" cx=\"17\" cy=\"23.5\" r=\"2.8\"/><circle class=\"d d2 ic-y\" cx=\"24\" cy=\"23.5\" r=\"2.8\"/><circle class=\"d d3 ic-y\" cx=\"31\" cy=\"23.5\" r=\"2.8\"/></svg>"}, {"k": "seguimiento", "name": "Disciplina de seguimiento", "line": "Lo que hacen después de cotizar, cuando nadie los vigila.", "week": 4, "icon": "<svg class=\"i-loop\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><g class=\"arrows\"><path class=\"ic-line\" d=\"M51 25A20.5 20.5 0 0 0 15.5 19\"/><path class=\"ic-line\" d=\"M13 39a20.5 20.5 0 0 0 35.5 6\"/><path class=\"ic-line\" d=\"M14.5 10.5v8.5h8.5M49.5 53.5V45H41\"/></g><rect class=\"ic-line\" x=\"22\" y=\"22\" width=\"20\" height=\"20\" rx=\"3.5\"/><path class=\"chk ic-line ic-ys\" pathLength=\"1\" d=\"M26.5 32.5l4 4 7.5-8.5\"/></svg>"}, {"k": "control", "name": "Herramientas y control", "line": "Si saben sus números o venden de memoria.", "week": 4, "icon": "<svg class=\"i-gauge\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><path class=\"ic-line\" d=\"M9 44a23 23 0 0 1 46 0\"/><path class=\"ic-line soft\" d=\"M14.5 29.5l3 2M32 21v4M49.5 29.5l-3 2M11.5 38h3.5M49 38h3.5\"/><g class=\"needle\"><path class=\"ic-line ic-ys\" d=\"M32 41 L32 23\"/></g><circle class=\"ic-y\" cx=\"32\" cy=\"41\" r=\"4.2\"/><path class=\"ic-line\" d=\"M19 52h26\"/></svg>"}];
-var SX_ITEMS = [{"a": 0, "t": "Cuando el cliente dice «está caro», lo primero que ofrecen es un descuento.", "g": false, "l": "Regalan margen antes de entender al cliente.", "w": 3}, {"a": 0, "t": "Se sienten cómodos hablando de dinero con el cliente.", "g": true, "l": "Les incomoda hablar de dinero, y el cliente lo nota.", "w": 2}, {"a": 0, "t": "Cuando no cierran, la culpa es del precio, del mercado o de la competencia.", "g": false, "l": "La culpa siempre es de afuera, así que nada cambia adentro.", "w": 2}, {"a": 0, "t": "Ven el «no» como información para la siguiente venta, no como rechazo.", "g": true, "l": "Cada «no» les pega en lo personal y frena la siguiente llamada.", "w": 1}, {"a": 0, "t": "Venden lo que a ellos les gusta, no lo que el cliente necesita.", "g": false, "l": "Venden desde su gusto, no desde la necesidad del cliente.", "w": 1}, {"a": 1, "t": "Si un día no entra nadie, no tienen a quién llamar.", "g": false, "l": "Sin clientes que lleguen solos, no hay ventas.", "w": 3}, {"a": 1, "t": "Cada asesor tiene su propia lista de prospectos y la trabaja cada semana.", "g": true, "l": "Nadie tiene cartera propia: dependen de lo que llegue.", "w": 2}, {"a": 1, "t": "Contestan los mensajes de prospectos horas después, o al día siguiente.", "g": false, "l": "Contestan tarde, y el prospecto le compra a quien contestó primero.", "w": 3}, {"a": 1, "t": "Piden referidos a los clientes que ya compraron.", "g": true, "l": "No piden referidos: desperdician a sus clientes contentos.", "w": 2}, {"a": 1, "t": "Su primer mensaje o llamada despierta interés, no solo manda información.", "g": true, "l": "Su primer contacto informa, pero no engancha.", "w": 1}, {"a": 2, "t": "Mandan el precio antes de saber para qué lo necesita el cliente.", "g": false, "l": "Cotizan a ciegas: precio antes que necesidad.", "w": 3}, {"a": 2, "t": "Hacen al menos tres preguntas antes de presentar.", "g": true, "l": "Presentan sin preguntar: todos los clientes escuchan el mismo discurso.", "w": 2}, {"a": 2, "t": "Ante una objeción, discuten o se quedan callados.", "g": false, "l": "Las objeciones los desarman: discuten o se callan.", "w": 2}, {"a": 2, "t": "Hablan de lo que gana el cliente, no de las características del catálogo.", "g": true, "l": "Recitan el catálogo en lugar de hablar de lo que le importa al cliente.", "w": 2}, {"a": 2, "t": "Piden el cierre de forma directa, sin esperar a que el cliente lo proponga.", "g": true, "l": "No piden el cierre: esperan a que el cliente se decida solo.", "w": 3}, {"a": 3, "t": "Después de cotizar, esperan a que el cliente regrese.", "g": false, "l": "Cotizan y esperan. Las cotizaciones se mueren solas.", "w": 3}, {"a": 3, "t": "Cada prospecto tiene fecha y motivo para el siguiente contacto.", "g": true, "l": "El seguimiento depende de la memoria, no de una fecha.", "w": 2}, {"a": 3, "t": "Hacen uno o dos seguimientos y se rinden.", "g": false, "l": "Se rinden al segundo intento y le dejan la venta al que insiste.", "w": 2}, {"a": 3, "t": "Tienen una rutina diaria de ventas que cumplen aunque nadie los vigile.", "g": true, "l": "Sin rutina: venden cuando hay ánimo, no cuando toca.", "w": 2}, {"a": 3, "t": "Su seguimiento es preguntar «¿ya lo pensó?».", "g": false, "l": "Su seguimiento no aporta nada nuevo; solo pregunta «¿ya lo pensó?».", "w": 1}, {"a": 4, "t": "Si les preguntas cuántas cotizaciones llevan este mes, no lo saben sin buscar.", "g": false, "l": "No saben sus números, así que no saben qué corregir.", "w": 3}, {"a": 4, "t": "Registran cada oportunidad en un CRM o una hoja, no en su memoria ni en su WhatsApp.", "g": true, "l": "La cartera vive en la memoria y en el WhatsApp de cada asesor.", "w": 2}, {"a": 4, "t": "Usan guiones o argumentos probados para las situaciones que más se repiten.", "g": true, "l": "Cada quien improvisa, aun en lo que pasa todos los días.", "w": 2}, {"a": 4, "t": "Si un asesor se va, se lleva sus clientes y nadie sabe en qué iba cada uno.", "g": false, "l": "Si se va un asesor, se va la cartera.", "w": 3}, {"a": 4, "t": "Revisan sus resultados como equipo cada semana.", "g": true, "l": "No hay revisión de números: nadie sabe qué está funcionando.", "w": 1}];
+var SX_ICONS = {"bolt": "<svg class=\"i-bolt\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><path class=\"bolt-f ic-y\" d=\"M37 5L15 36h15l-5 23 25-33H34z\"/><path class=\"ic-line\" d=\"M37 5L15 36h15l-5 23 25-33H34z\"/><path class=\"ic-line ic-ys spark\" d=\"M8 14l4 3M54 46l4 3M52 10l-3 4\"/></svg>", "zig": "<svg class=\"i-zig\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><path class=\"ic-line soft\" d=\"M8 8v46h50\"/><path class=\"ic-line ic-ys zz\" pathLength=\"1\" d=\"M11 42l8-18 8 13 9-23 8 21 8-11 7 18\"/><circle class=\"ic-y zd\" cx=\"59\" cy=\"42\" r=\"3.4\"/></svg>", "fuel": "<svg class=\"i-fuel\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><path class=\"ic-line\" d=\"M8 46a24 24 0 0 1 48 0\"/><path class=\"ic-line soft\" d=\"M13.6 30.6l3.2 2.2M32 22v4.2M50.4 30.6l-3.2 2.2\"/><path class=\"ic-line\" d=\"M15 45h-6v10h6M9 50h5M49 45h6M49 45v10M49 50h5\"/><g class=\"needle\"><path class=\"ic-line ic-ys\" d=\"M32 46V27\"/></g><circle class=\"ic-c\" cx=\"32\" cy=\"46\" r=\"3.6\"/><g class=\"warn\"><path class=\"ic-y\" d=\"M27 6h7v10h-7z\"/><path class=\"ic-line ic-ys\" d=\"M34 8l3 2v6\"/></g></svg>", "hammer": "<svg class=\"i-hammer\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><path class=\"ic-line soft\" d=\"M6 56h54\"/><g class=\"screw\"><rect class=\"ic-line\" x=\"43\" y=\"42.5\" width=\"13\" height=\"4.5\" rx=\"1.5\"/><path class=\"ic-line\" d=\"M46.5 47v9M52.5 47v9\"/><path class=\"ic-line soft\" d=\"M46.5 50l6 2M46.5 53l6 2\"/></g><g class=\"spk\"><path class=\"ic-line ic-ys\" d=\"M41 37l-3-3M49.5 35v-4M58 37l3-3\"/></g><g class=\"hm\"><path class=\"ic-line\" d=\"M14 52L33 22\"/><path class=\"ic-line ic-ys hd\" d=\"M25.4 17.2l15.2 9.6\"/></g></svg>", "dice": "<svg class=\"i-dice\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><path class=\"ic-line soft\" d=\"M6 55h52\"/><g class=\"d1\"><rect class=\"ic-line\" x=\"8\" y=\"30\" width=\"22\" height=\"22\" rx=\"4.5\"/><circle class=\"ic-y\" cx=\"14\" cy=\"36\" r=\"2.4\"/><circle class=\"ic-y\" cx=\"19\" cy=\"41\" r=\"2.4\"/><circle class=\"ic-y\" cx=\"24\" cy=\"46\" r=\"2.4\"/></g><g class=\"d2\"><rect class=\"ic-line\" x=\"34\" y=\"24\" width=\"22\" height=\"22\" rx=\"4.5\"/><circle class=\"ic-y\" cx=\"40\" cy=\"30\" r=\"2.4\"/><circle class=\"ic-y\" cx=\"50\" cy=\"30\" r=\"2.4\"/><circle class=\"ic-y\" cx=\"45\" cy=\"35\" r=\"2.4\"/><circle class=\"ic-y\" cx=\"40\" cy=\"40\" r=\"2.4\"/><circle class=\"ic-y\" cx=\"50\" cy=\"40\" r=\"2.4\"/></g></svg>", "target": "<svg class=\"i-target\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><circle class=\"ic-line\" cx=\"28\" cy=\"36\" r=\"22\"/><circle class=\"ic-line soft\" cx=\"28\" cy=\"36\" r=\"14\"/><circle class=\"ic-line\" cx=\"28\" cy=\"36\" r=\"6.5\"/><circle class=\"ic-y\" cx=\"28\" cy=\"36\" r=\"2.6\"/><g class=\"dart a1\"><path class=\"ic-line\" d=\"M28 36l22-22\"/><path class=\"ic-line ic-ys\" d=\"M50 14l2-7M50 14l7-2\"/></g><g class=\"dart a2\"><path class=\"ic-line\" d=\"M28 36l25-14\"/><path class=\"ic-line ic-ys\" d=\"M53 22l1-7M53 22l6 3\"/></g><g class=\"dart a3\"><path class=\"ic-line\" d=\"M28 36l15-26\"/><path class=\"ic-line ic-ys\" d=\"M43 10l-2-7M43 10l7-2\"/></g></svg>", "jenga": "<svg class=\"i-jenga\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><path class=\"ic-line soft\" d=\"M8 57h48\"/><g class=\"tw\"><rect class=\"ic-line\" x=\"17\" y=\"49\" width=\"30\" height=\"7\" rx=\"1.5\"/><rect class=\"ic-line\" x=\"17\" y=\"41\" width=\"9\" height=\"7\" rx=\"1.5\"/><rect class=\"ic-line\" x=\"38\" y=\"41\" width=\"9\" height=\"7\" rx=\"1.5\"/><rect class=\"ic-line\" x=\"17\" y=\"33\" width=\"30\" height=\"7\" rx=\"1.5\"/><rect class=\"ic-line\" x=\"17\" y=\"25\" width=\"9\" height=\"7\" rx=\"1.5\"/><rect class=\"ic-line\" x=\"27.5\" y=\"25\" width=\"9\" height=\"7\" rx=\"1.5\"/><rect class=\"ic-line\" x=\"38\" y=\"25\" width=\"9\" height=\"7\" rx=\"1.5\"/><rect class=\"ic-line\" x=\"17\" y=\"17\" width=\"30\" height=\"7\" rx=\"1.5\"/></g><rect class=\"ic-line ic-ys pull\" x=\"27.5\" y=\"41\" width=\"9\" height=\"7\" rx=\"1.5\"/></svg>", "loop": "<svg class=\"i-loop\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><g class=\"arrows\"><path class=\"ic-line\" d=\"M51 25A20.5 20.5 0 0 0 15.5 19\"/><path class=\"ic-line\" d=\"M13 39a20.5 20.5 0 0 0 35.5 6\"/><path class=\"ic-line\" d=\"M14.5 10.5v8.5h8.5M49.5 53.5V45H41\"/></g><rect class=\"ic-line\" x=\"22\" y=\"22\" width=\"20\" height=\"20\" rx=\"3.5\"/><path class=\"chk ic-line ic-ys\" pathLength=\"1\" d=\"M26.5 32.5l4 4 7.5-8.5\"/></svg>", "chat": "<svg class=\"i-chat\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><path class=\"ic-line\" d=\"M7 12h34v23H21l-8 7v-7H7z\"/><path class=\"ic-line\" d=\"M41 23h16v21h-5v7l-8-7H29v-9\"/><circle class=\"d ic-y\" cx=\"17\" cy=\"23.5\" r=\"2.8\"/><circle class=\"d d2 ic-y\" cx=\"24\" cy=\"23.5\" r=\"2.8\"/><circle class=\"d d3 ic-y\" cx=\"31\" cy=\"23.5\" r=\"2.8\"/></svg>", "radar": "<svg class=\"i-radar\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><circle class=\"ic-line\" cx=\"32\" cy=\"32\" r=\"25\"/><circle class=\"ic-line soft\" cx=\"32\" cy=\"32\" r=\"14\"/><g class=\"sweep\"><path class=\"ic-fan\" d=\"M32 32 L32 7 A25 25 0 0 1 53.65 19.5 Z\"/><path class=\"ic-line ic-ys\" d=\"M32 32 L32 7\"/></g><circle class=\"blip ic-y\" cx=\"45\" cy=\"22\" r=\"3\"/><circle class=\"blip b2 ic-y\" cx=\"21\" cy=\"41\" r=\"3\"/><circle class=\"blip b3 ic-y\" cx=\"44\" cy=\"44\" r=\"2.5\"/><circle class=\"ic-c\" cx=\"32\" cy=\"32\" r=\"3\"/></svg>"};
+/* Scanner de Ventas · SET (Sistema, Energía, Técnica)
+   Evalúa las prácticas del negocio, no a las personas. */
 (function(){
   var sq = document.getElementById('sq'), res = document.getElementById('res');
-  if (!sq || !res || !window.SX_AXES) return;
-  var AX = SX_AXES, IT = SX_ITEMS, N = IT.length, STEPS = AX.length;
+  if (!sq || !res) return;
+  var IC = window.SX_ICONS || {};
   var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   var WA = 'https://wa.me/526142468106';
-  var ans = {}, step = 0;
-  IT.forEach(function(x, i){ x.i = i; });
-  function itemsOf(a){ return IT.filter(function(x){ return x.a === a; }); }
-  function count(){ return Object.keys(ans).length; }
-  function scrollTo(el){ var y = el.getBoundingClientRect().top + window.pageYOffset - 96; window.scrollTo({ top: y, behavior: reduce ? 'auto' : 'smooth' }); }
 
+  // ---------------------------------------------------------------- datos
+  var STATS = {
+    s: { k: 's', name: 'Sistema', q: '¿Qué sostiene la disciplina cuando tú no estás?', icon: 'loop' },
+    e: { k: 'e', name: 'Energía', q: '¿Alguien cuida la cabeza y la energía de tu equipo, o se deja a la suerte?', icon: 'bolt' },
+    t: { k: 't', name: 'Técnica', q: '¿Tu negocio tiene una forma de vender, o cada quien vende a su manera?', icon: 'chat' }
+  };
+  var ORDER = ['s', 'e', 't'];
+
+  var MODS = {
+    '01': { s: 'e', n: 'Energía y bienestar', l: 'Cómo cuidar el ánimo para vender con ganas todos los días.' },
+    '02': { s: 'e', n: 'Propósito y fortalezas', l: 'Para qué trabaja cada asesor y en qué es bueno por naturaleza.' },
+    '03': { s: 'e', n: 'Presión y rechazo', l: 'Qué hacer con el miedo, el «no» y los días malos.' },
+    '04': { s: 'e', n: 'Actitud de protagonista', l: 'Hacerse cargo de su resultado y hablar de dinero sin culpa.' },
+    '05': { s: 't', n: 'Primer contacto y confianza', l: 'Cómo abordar al cliente y ganarse su confianza desde el saludo.' },
+    '06': { s: 't', n: 'Conocer al cliente', l: 'Preguntar para entender qué necesita y qué lo frena.' },
+    '07': { s: 't', n: 'Presentar y ofrecer todo', l: 'Mostrar el valor y ofrecer todo lo que le sirve al cliente.' },
+    '08': { s: 't', n: 'Objeciones y cierre', l: 'Qué responder a «está caro» o «lo voy a pensar», y cómo cerrar.' },
+    '09': { s: 's', n: 'Prospección', l: 'Buscar clientes nuevos todos los días, sin esperar a que lleguen.' },
+    '10': { s: 's', n: 'Seguimiento y recomendaciones', l: 'Dar seguimiento a cada cliente y pedir que lo recomienden.' },
+    '11': { s: 's', n: 'Medir su propio avance', l: 'Revisar cada semana lo que hizo y lo que vendió.' },
+    '12': { s: 's', n: 'Tiempo y energía', l: 'Organizar la semana para rendir sin quemarse.' }
+  };
+  var MOD_KEYS = Object.keys(MODS).sort();
+
+  var ITEMS = [
+    // Sistema
+    { s: 's', m: '09', w: 3, t: 'Cada asesor tiene horas apartadas en su agenda para buscar clientes nuevos, y se respetan.' },
+    { s: 's', m: '09', w: 1, t: 'Sabes qué parte de tus ventas viene de clientes que buscó tu equipo y qué parte de los que llegaron solos.' },
+    { s: 's', m: '10', w: 3, t: 'Toda cotización tiene fecha y motivo para el siguiente contacto.' },
+    { s: 's', m: '10', w: 1, t: 'Pedir recomendaciones es un paso fijo de cada entrega.' },
+    { s: 's', m: '11', w: 3, t: 'Cada semana se revisan los números de actividad de cada asesor: contactos, citas, cotizaciones y cierres.' },
+    { s: 's', m: '11', w: 2, t: 'Si un asesor se va mañana, su cartera y el estado de cada cliente se quedan en el negocio.' },
+    { s: 's', m: '12', w: 2, t: 'La semana de cada asesor tiene una estructura: qué hace cada día y a qué hora.' },
+    { s: 's', m: '12', w: 1, t: 'Las tareas administrativas tienen horario o responsable, para que no le roben tiempo a la venta.' },
+    // Energía
+    { s: 'e', m: '01', w: 2, t: 'La semana arranca con una junta de la que el equipo sale con más energía que con la que llegó.' },
+    { s: 'e', m: '01', w: 2, t: 'Cuando un asesor trae una mala racha, se platica uno a uno antes de que se note en sus números.' },
+    { s: 'e', m: '02', w: 1, t: 'Sabes para qué quiere vender más cada asesor este año, además de la comisión.' },
+    { s: 'e', m: '02', w: 1, t: 'Repartes clientes y tareas según en qué es bueno cada asesor.' },
+    { s: 'e', m: '03', w: 3, t: 'Los descuentos tienen reglas y un tope, también en la última semana del mes.' },
+    { s: 'e', m: '03', w: 2, t: 'Las ventas perdidas se revisan para aprender de ellas, sin buscar culpables.' },
+    { s: 'e', m: '04', w: 2, t: 'Cada asesor tiene su propia meta y la revisa contigo cada semana.' },
+    { s: 'e', m: '04', w: 2, t: 'En el equipo se practica cómo decir el precio, igual que cualquier otra parte de la venta.' },
+    // Técnica
+    { s: 't', m: '05', w: 3, t: 'Hay una forma definida de contestar el primer mensaje o llamada, y todos la usan.' },
+    { s: 't', m: '05', w: 2, t: 'Sabes cuánto tarda tu equipo, en promedio, en contestarle a un prospecto nuevo.' },
+    { s: 't', m: '06', w: 3, t: 'Hay preguntas definidas que todo asesor hace antes de presentar o cotizar.' },
+    { s: 't', m: '06', w: 1, t: 'Cuando se pierde una venta, puedes saber qué necesitaba el cliente y qué lo frenó.' },
+    { s: 't', m: '07', w: 2, t: 'Está definido qué ofrecer junto con cada producto, y se ofrece en cada venta.' },
+    { s: 't', m: '07', w: 1, t: 'Lo que le funciona a un asesor se comparte con todo el equipo.' },
+    { s: 't', m: '08', w: 2, t: 'Tienen respuestas trabajadas para las objeciones que más escuchan.' },
+    { s: 't', m: '08', w: 3, t: 'Practican en equipo, con casos reales, al menos una vez al mes.' }
+  ];
+  ITEMS.forEach(function(x, i){ x.i = i; });
+
+  var SCALE = [{ v: 0, l: 'No lo hacemos' }, { v: 1, l: 'A veces' }, { v: 2, l: 'Siempre' }];
+
+  var FILTERS = [
+    { k: 'n', q: '¿Cuántos asesores tiene tu equipo?', o: ['1 o 2', '3 a 5', '6 a 8', '9 a 12', 'Más de 12'] },
+    { k: 'mk', q: '¿Hoy tienes una estrategia de marketing que te trae prospectos de forma constante?', o: ['Sí', 'A ratos', 'No'] },
+    { k: 'who', q: '¿Quién cierra la mayoría de las ventas?', o: ['Yo', 'Dos o tres del equipo', 'Está repartido'] },
+    { k: 'bel', q: '¿Qué crees que le falta a tu equipo?', o: ['Ganas', 'Saber vender', 'Constancia y orden', 'No sé'] }
+  ];
+  var BELIEF_STAT = { 'Ganas': 'e', 'Saber vender': 't', 'Constancia y orden': 's' };
+  var BELIEF_TXT = { 'Ganas': 'Les faltan ganas.', 'Saber vender': 'Les falta saber vender.', 'Constancia y orden': 'Les falta constancia y orden.', 'No sé': 'No tenías claro qué fallaba.' };
+
+  var PROFILES = {
+    s: { k: 's', name: 'Equipo de rachas', line: 'Venden cuando hay ánimo, no cuando toca.', icon: 'zig' },
+    e: { k: 'e', name: 'Equipo en reserva', line: 'Saben vender y tienen con qué, pero el tanque va vacío.', icon: 'fuel' },
+    t: { k: 't', name: 'Equipo de fuerza bruta', line: 'Trabajan duro y convierten poco.', icon: 'hammer' },
+    luck: { k: 'luck', name: 'Equipo a la suerte', line: 'Cuando el mes sale bien, nadie sabe bien por qué.', icon: 'dice' },
+    ok: { k: 'ok', name: 'Equipo con método', line: 'Tu negocio tiene prácticas que funcionan aunque tú no estés.', icon: 'target' }
+  };
+  var LOWEST_TXT = {
+    s: { h: 'Lo que más falla es el sistema.', p: 'Sin sistema, la energía se apaga y la técnica se olvida.' },
+    e: { h: 'Lo que más falla es la energía.', p: 'Saben qué hacer y tienen con qué, pero nadie cuida el tanque.' },
+    t: { h: 'Lo que más falla es la técnica.', p: 'Le echan ganas y tienen orden, pero cada quien vende a su manera.' },
+    ok: { h: 'Tus prácticas están sólidas.', p: 'Tu negocio tiene con qué sostener lo que tu equipo hace bien.' },
+    luck: { h: 'Fallan las tres stats.', p: 'Ninguna práctica sostiene la venta todavía: ni el sistema, ni la energía, ni la técnica.' }
+  };
+  var LV = { green: 'Sólido', amber: 'A medias', red: 'Débil' };
+  var MLV = { green: 'Instalado', amber: 'A medias', red: 'No existe' };
+
+  // ---------------------------------------------------------------- estado
+  var f = {}, ans = {}, step = 0;
+  var STEPS = [{ k: 'f' }, { k: 's' }, { k: 'e' }, { k: 't' }];
+  var TOTAL = FILTERS.length + ITEMS.length;
+
+  function itemsOf(s){ return ITEMS.filter(function(x){ return x.s === s; }); }
+  function answered(){ return Object.keys(f).length + Object.keys(ans).length; }
+  function esc(t){ return String(t).replace(/[&<>"]/g, function(c){ return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function ico(name, cls){ return '<span class="sx-ico' + (cls ? ' ' + cls : '') + '">' + (IC[name] || '') + '</span>'; }
+  function goTo(el){ var y = el.getBoundingClientRect().top + window.pageYOffset - 96; window.scrollTo({ top: y, behavior: reduce ? 'auto' : 'smooth' }); }
+
+  // ---------------------------------------------------------------- cuestionario
   function renderStep(){
-    var ax = AX[step], its = itemsOf(step);
+    var st = STEPS[step], head, body, next;
+    if (st.k === 'f') {
+      head = '<div class="sq-axis">' + ico('radar') + '<div><p class="sq-k">Antes de empezar</p><h2>Cuatro datos de tu negocio</h2><p>Nos ayudan a leer tu resultado.</p></div></div>';
+      body = '<ol class="items">' + FILTERS.map(function(x){
+        return '<li class="item fq' + (f[x.k] !== undefined ? ' done' : '') + '" data-row="f-' + x.k + '"><p>' + x.q + '</p>' +
+          '<div class="opts" role="group" aria-label="' + esc(x.q) + '">' + x.o.map(function(o){
+            return '<button type="button" data-f="' + x.k + '" data-v="' + esc(o) + '" aria-pressed="' + (f[x.k] === o) + '">' + o + '</button>';
+          }).join('') + '</div></li>';
+      }).join('') + '</ol>';
+      next = 'Empezar<span class="nx"> con Sistema</span>';
+    } else {
+      var S = STATS[st.k], n = ORDER.indexOf(st.k) + 1;
+      head = '<div class="sq-axis">' + ico(S.icon) + '<div><p class="sq-k">Stat ' + n + ' de 3</p><h2>' + S.name + '</h2><p>' + S.q + '</p></div></div>' +
+        '<p class="sq-note">Marca <b>Siempre</b> solo si pasa aunque tú no estés.</p>';
+      body = '<ol class="items">' + itemsOf(st.k).map(function(x){
+        var v = ans[x.i];
+        return '<li class="item' + (v !== undefined ? ' done' : '') + '" data-row="' + x.i + '"><p>' + x.t + '</p>' +
+          '<div class="yn yn3" role="group" aria-label="¿Pasa en tu negocio?">' + SCALE.map(function(o){
+            return '<button type="button" data-i="' + x.i + '" data-v="' + o.v + '" aria-pressed="' + (v === o.v) + '">' + o.l + '</button>';
+          }).join('') + '</div></li>';
+      }).join('') + '</ol>';
+      next = step === STEPS.length - 1 ? 'Ver mi resultado' : 'Siguiente<span class="nx">: ' + STATS[STEPS[step + 1].k].name + '</span>';
+    }
     sq.innerHTML =
-      '<div class="sq-top"><span>Eje ' + (step + 1) + ' de ' + STEPS + '</span><span id="sq-count"></span></div>' +
-      '<div class="sq-bar" role="progressbar" aria-label="Avance" aria-valuemin="0" aria-valuemax="' + N + '"><i></i></div>' +
-      '<div class="sq-panel">' +
-        '<div class="sq-axis"><span class="sx-ico">' + ax.icon + '</span><div><p class="sq-k">Eje ' + (step + 1) + '</p><h2>' + ax.name + '</h2><p>' + ax.line + '</p></div></div>' +
-        '<ol class="items">' + its.map(function(x){
-          var v = ans[x.i];
-          return '<li class="item' + (v !== undefined ? ' done' : '') + '" data-row="' + x.i + '"><p>' + x.t + '</p>' +
-            '<div class="yn" role="group" aria-label="¿Tu equipo lo hace?">' +
-            '<button type="button" data-i="' + x.i + '" data-v="1" aria-pressed="' + (v === 1) + '">Sí lo hacen</button>' +
-            '<button type="button" data-i="' + x.i + '" data-v="0" aria-pressed="' + (v === 0) + '">No lo hacen</button></div></li>';
-        }).join('') + '</ol>' +
-      '</div>' +
+      '<div class="sq-top"><span>Paso ' + (step + 1) + ' de ' + STEPS.length + '</span><span id="sq-count"></span></div>' +
+      '<div class="sq-bar" role="progressbar" aria-label="Avance" aria-valuemin="0" aria-valuemax="' + TOTAL + '"><i></i></div>' +
+      '<div class="sq-panel">' + head + body + '</div>' +
       '<div class="sq-nav"><button class="btn btn-line" type="button" id="sq-back"' + (step === 0 ? ' hidden' : '') + '>← Anterior</button>' +
       '<span class="sq-hint" id="sq-hint"></span>' +
-      '<button class="btn btn-dark" type="button" id="sq-next">' + (step === STEPS - 1 ? 'Ver mi resultado' : 'Siguiente eje') + ' →</button></div>';
+      '<button class="btn btn-dark" type="button" id="sq-next">' + next + ' →</button></div>';
     update();
   }
+  function pending(){
+    var st = STEPS[step];
+    if (st.k === 'f') return FILTERS.filter(function(x){ return f[x.k] === undefined; }).length;
+    return itemsOf(st.k).filter(function(x){ return ans[x.i] === undefined; }).length;
+  }
   function update(){
-    var its = itemsOf(step), done = its.filter(function(x){ return ans[x.i] !== undefined; }).length, c = count();
-    var bar = sq.querySelector('.sq-bar'); bar.setAttribute('aria-valuenow', c); bar.firstChild.style.width = (c / N * 100) + '%';
-    document.getElementById('sq-count').textContent = c + ' de ' + N + ' conductas';
-    var next = document.getElementById('sq-next'); next.disabled = done < its.length;
-    document.getElementById('sq-hint').textContent = done < its.length ? 'Faltan ' + (its.length - done) : '';
+    var c = answered(), left = pending();
+    var bar = sq.querySelector('.sq-bar'); bar.setAttribute('aria-valuenow', c); bar.firstChild.style.width = (c / TOTAL * 100) + '%';
+    document.getElementById('sq-count').textContent = c + ' de ' + TOTAL + ' respuestas';
+    document.getElementById('sq-next').disabled = left > 0;
+    document.getElementById('sq-hint').textContent = left ? 'Faltan ' + left : '';
   }
   sq.addEventListener('click', function(ev){
     var b = ev.target.closest('button'); if (!b) return;
-    if (b.hasAttribute('data-i')) {
-      var i = +b.getAttribute('data-i'); ans[i] = +b.getAttribute('data-v');
-      var row = sq.querySelector('[data-row="' + i + '"]'); row.classList.add('done');
+    var row = null;
+    if (b.hasAttribute('data-f')) {
+      f[b.getAttribute('data-f')] = b.getAttribute('data-v');
+      row = sq.querySelector('[data-row="f-' + b.getAttribute('data-f') + '"]');
+    } else if (b.hasAttribute('data-i')) {
+      ans[+b.getAttribute('data-i')] = +b.getAttribute('data-v');
+      row = sq.querySelector('[data-row="' + b.getAttribute('data-i') + '"]');
+    }
+    if (row) {
+      row.classList.add('done');
       row.querySelectorAll('button').forEach(function(x){ x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
       update(); return;
     }
-    if (b.id === 'sq-back' && step > 0) { step--; renderStep(); scrollTo(sq); }
+    if (b.id === 'sq-back' && step > 0) { step--; renderStep(); goTo(sq); }
     if (b.id === 'sq-next' && !b.disabled) {
-      if (step < STEPS - 1) { step++; renderStep(); scrollTo(sq); }
-      else { showResult(); }
+      if (step < STEPS.length - 1) { step++; renderStep(); goTo(sq); }
+      else showResult();
     }
   });
 
-  var LV = { red: 'Fuga', amber: 'En riesgo', green: 'Sólido' };
-  function compute(){
-    var axes = AX.map(function(ax, a){
-      var leaks = itemsOf(a).filter(function(x){ return (x.g && ans[x.i] === 0) || (!x.g && ans[x.i] === 1); });
-      var n = leaks.length;
-      return { ax: ax, n: n, lvl: n >= 4 ? 'red' : (n >= 2 ? 'amber' : 'green'), leaks: leaks };
-    });
-    var total = 0, reds = 0, ambers = 0, all = [];
-    axes.forEach(function(r){ total += r.n; if (r.lvl === 'red') reds++; if (r.lvl === 'amber') ambers++; r.leaks.forEach(function(x){ all.push(x); }); });
-    all.sort(function(a, b){ return b.w - a.w || a.i - b.i; });
-    var v = (reds >= 2 || total >= 11) ? 'red' : ((total <= 4 && reds === 0 && ambers <= 1) ? 'green' : 'amber');
-    return { axes: axes, total: total, v: v, top: all.slice(0, 3) };
+  // ---------------------------------------------------------------- cálculo
+  function pct(list){
+    var got = 0, max = 0;
+    list.forEach(function(x){ got += (ans[x.i] || 0) * x.w; max += 2 * x.w; });
+    return max ? Math.round(got / max * 100) : 0;
   }
-  function names(list){ return list.length <= 1 ? (list[0] || '') : list.slice(0, -1).join(', ') + ' y ' + list[list.length - 1]; }
+  function lvl(p){ return p >= 75 ? 'green' : (p >= 50 ? 'amber' : 'red'); }
+  function mlvl(p){ return p >= 75 ? 'green' : (p >= 35 ? 'amber' : 'red'); }
 
-  function showResult(){
-    var r = compute();
-    var weak = r.axes.filter(function(x){ return x.lvl !== 'green'; }).map(function(x){ return x.ax.name.toLowerCase(); });
-    var V = {
-      red: { chip: 'Necesitan entrenamiento', h: 'Tu equipo vende a la suerte.', p: 'Hay fugas en ' + weak.length + ' de los 5 ejes. Las ventas que cierran, las cierran a pesar del proceso, no gracias a él. FOX está diseñado exactamente para esto: instalar un método que todo el equipo replica.', prog: 'FOX Training', href: 'fox-training' },
-      amber: { chip: 'Entrenamiento recomendado', h: 'Tienes base, pero se te escapan ventas.', p: 'Tu equipo hace varias cosas bien, pero en ' + names(weak) + ' está dejando dinero en la mesa. FOX trabaja justo esos puntos y te ahorra meses de prueba y error.', prog: 'FOX Training', href: 'fox-training' },
-      green: { chip: 'Ventas, descartado', h: 'Hoy no necesitas FOX.', p: 'Tu equipo comercial tiene método, y te lo decimos así de claro. Pero si llegaste hasta aquí, algo quieres resolver. Ventas está descartado: busquemos dónde. El Diagnóstico arewá revisa liderazgo, comunicación y forma de trabajar en un día, y te dice qué sigue. O si no hace falta nada.', prog: 'el Diagnóstico arewá', href: 'diagnostico-arewa' }
-    }[r.v];
-    var rows = r.axes.map(function(x, k){
-      var segs = ''; for (var s = 0; s < 5; s++) segs += '<i class="' + (s < x.n ? 'on ' + x.lvl : '') + '" style="--s:' + s + '"></i>';
-      return '<li class="mrow" style="--k:' + k + '"><span class="sx-ico">' + x.ax.icon + '</span><span class="mr-body"><b>' + x.ax.name + '</b><small>Lo entrena FOX en la semana ' + x.ax.week + '</small><span class="segs" aria-label="' + x.n + ' fugas de 5">' + segs + '</span></span><span class="st ' + x.lvl + '">' + LV[x.lvl] + '</span></li>';
+  function compute(){
+    var stats = {}, mods = {};
+    ORDER.forEach(function(k){ var p = pct(itemsOf(k)); stats[k] = { k: k, p: p, lvl: lvl(p) }; });
+    MOD_KEYS.forEach(function(m){
+      var list = ITEMS.filter(function(x){ return x.m === m; });
+      var p = pct(list), w = list.reduce(function(a, x){ return a + x.w; }, 0);
+      mods[m] = { m: m, p: p, w: w, lvl: mlvl(p) };
+    });
+    var reds = ORDER.filter(function(k){ return stats[k].p < 50; }).length;
+    // la stat más baja; en empate pesa primero el sistema, luego la técnica
+    var low = ['s', 't', 'e'].reduce(function(a, k){ return stats[k].p < stats[a].p ? k : a; }, 's');
+    var allOk = ORDER.every(function(k){ return stats[k].p >= 75; });
+    var prof = reds >= 2 ? PROFILES.luck : (allOk ? PROFILES.ok : PROFILES[low]);
+
+    var aVeces = ITEMS.filter(function(x){ return ans[x.i] === 1; }).length, dep = null;
+    if (f.who === 'Yo') dep = { h: 'Tu venta depende de ti.', p: 'Si te vas una semana, ¿quién cierra?' };
+    else if (f.who === 'Dos o tres del equipo') dep = { h: 'Tu venta depende de dos o tres personas.', p: 'Si una se va, se lleva su cartera y su forma de vender.' };
+    else if (aVeces >= 10) dep = { h: 'Tus prácticas dependen de quién esté.', p: 'Marcaste «A veces» en ' + aVeces + ' de 24. Lo que funciona, funciona por persona.' };
+
+    // dato que cruza el marketing con las stats
+    var mk = null, hasMk = f.mk === 'Sí' || f.mk === 'A ratos';
+    if (hasMk && stats.t.p < 50) mk = 'Estás pagando por prospectos que tu equipo no convierte.';
+    else if (hasMk && mods['10'].p < 50) mk = 'Te llegan prospectos y se enfrían en el WhatsApp.';
+    else if (f.mk === 'No' && mods['09'].p < 50) mk = 'Nadie te está trayendo clientes: ni tu marketing ni tu equipo.';
+    else if (f.mk === 'No' && mods['09'].p >= 75) mk = 'Tu equipo genera sus propios clientes. Con marketing, tendría más con qué trabajar.';
+
+    // ruta: módulos que no existen o van a medias, del más bajo al más alto
+    var weak = MOD_KEYS.map(function(m){ return mods[m]; }).filter(function(x){ return x.p < 50; })
+      .sort(function(a, b){ return a.p - b.p || b.w - a.w || (a.m < b.m ? -1 : 1); });
+    var route = weak.slice(0, 4);
+    if (route.length < 3) {
+      MOD_KEYS.map(function(m){ return mods[m]; }).filter(function(x){ return x.p >= 50 && x.p < 75; })
+        .sort(function(a, b){ return a.p - b.p || b.w - a.w; })
+        .forEach(function(x){ if (route.length < 3) route.push(x); });
+    }
+    var plan;
+    if (prof.k === 'ok') plan = 'diag';
+    else if (f.n === '1 o 2') plan = 'talk';
+    else if (prof.k === 'luck' || weak.length >= 6) plan = 'full';
+    else plan = 'custom';
+
+    var noInst = MOD_KEYS.filter(function(m){ return mods[m].p < 75; }).length;
+    return { stats: stats, mods: mods, prof: prof, low: low, dep: dep, mk: mk, aVeces: aVeces, route: route, plan: plan, weak: weak, noInst: noInst };
+  }
+
+  // ---------------------------------------------------------------- resultado
+  function groupNote(){
+    return { '3 a 5': 'Para tu equipo, un grupo de FOX de hasta 8 asesores.', '6 a 8': 'Para tu equipo, un grupo de FOX de 8 asesores.', '9 a 12': 'Para tu equipo, un grupo de FOX ampliado hasta 12 asesores.', 'Más de 12': 'Con más de 12 asesores, FOX se arma en dos grupos.' }[f.n] || '';
+  }
+  function modList(list){
+    return '<ol class="route">' + list.map(function(x, k){
+      var M = MODS[x.m];
+      return '<li style="--k:' + k + '"><span class="r-n">' + x.m + '</span><span><b>' + M.n + '</b><small>' + M.l + '</small></span><span class="mst ' + x.lvl + '">' + MLV[x.lvl] + '</span></li>';
+    }).join('') + '</ol>';
+  }
+  function nextStep(r){
+    var names = r.route.map(function(x){ return x.m + ' ' + MODS[x.m].n; });
+    if (r.plan === 'diag') return {
+      k: 'Tu siguiente paso', h: 'Hoy no necesitas FOX.',
+      p: 'Tu negocio tiene prácticas que funcionan aunque tú no estés, y te lo decimos así de claro. Si llegaste hasta aquí, algo quieres resolver: el Diagnóstico arewá revisa liderazgo, comunicación y forma de trabajar en un día, y te dice qué sigue. O si no hace falta nada.',
+      list: '', prog: 'el Diagnóstico arewá', anchor: 'diagnostico-arewa', btn: 'Agendar mi Diagnóstico', link: '<a class="tlink" href="diagnostico-arewa.html">Conoce el Diagnóstico arewá</a>',
+      wa: 'Mi siguiente paso según el Scanner: el Diagnóstico arewá.'
+    };
+    if (r.plan === 'talk') return {
+      k: 'Tu siguiente paso', h: 'Una conversación para tu caso.',
+      p: 'Con 1 o 2 asesores, un grupo de FOX no es lo más eficiente. Platiquemos y armamos la ruta empezando por lo que tu negocio no tiene instalado:',
+      list: modList(r.route), prog: 'una ruta para un equipo chico', anchor: 'fox-training', btn: 'Agendar una conversación', link: '<a class="tlink" href="fox-training.html">Conoce FOX Training</a>',
+      wa: 'Empezaría por: ' + names.join(', ') + '.'
+    };
+    if (r.plan === 'full') return {
+      k: 'Tu siguiente paso', h: 'FOX completo.',
+      p: 'Tu negocio no tiene instalados ' + r.noInst + ' de los 12 módulos. Te conviene instalar el método completo, en orden, en lugar de parchar por partes. ' + groupNote(),
+      list: '', prog: 'FOX Training completo', anchor: 'fox-training', btn: 'Agendar una conversación', link: '<a class="tlink" href="fox-training.html#oferta">Ver la oferta completa de FOX</a>',
+      wa: 'Mi siguiente paso según el Scanner: FOX completo (' + r.noInst + ' de 12 módulos sin instalar).'
+    };
+    return {
+      k: 'Tu siguiente paso', h: 'Tu ruta FOX Custom.',
+      p: 'Empieza por los módulos que tu negocio no tiene instalados. ' + groupNote(),
+      list: modList(r.route), prog: 'FOX Custom con esta ruta', anchor: 'fox-training', btn: 'Agendar una conversación', link: '<a class="tlink" href="fox-training.html#oferta">Ver la oferta completa de FOX</a>',
+      wa: 'Mi ruta FOX Custom: ' + names.join(', ') + '.'
+    };
+  }
+
+  function statRows(r, k0){
+    return ORDER.map(function(k, j){
+      var x = r.stats[k];
+      return '<li style="--k:' + (k0 + j) + '">' + ico(STATS[k].icon) + '<b>' + STATS[k].name + '</b>' +
+        '<span class="sbar"><i class="' + x.lvl + '" style="--p:' + Math.max(x.p, 3) + '%"></i></span>' +
+        '<span class="spc">' + x.p + '</span><span class="st ' + x.lvl + '">' + LV[x.lvl] + '</span></li>';
     }).join('');
-    var leaks = r.top.length ? r.top.map(function(x, k){
-      return '<li style="--k:' + k + '"><span class="lk-x" aria-hidden="true">✕</span><span><small>' + AX[x.a].name + '</small>' + x.l + '</span></li>';
-    }).join('') : '<li class="none"><span>No encontramos fugas importantes. Bien hecho.</span></li>';
+  }
+  function mapHTML(r){
+    return ['e', 't', 's'].map(function(k){
+      var ms = MOD_KEYS.filter(function(m){ return MODS[m].s === k; });
+      return '<div class="mg"><p class="mg-h">' + ico(STATS[k].icon) + STATS[k].name + ' <small>' + ms[0] + '–' + ms[ms.length - 1] + '</small></p><ul>' +
+        ms.map(function(m){ var x = r.mods[m]; return '<li class="' + x.lvl + '"><span class="mg-n">' + m + '</span><span class="mg-t">' + MODS[m].n + '</span><span class="mg-s">' + MLV[x.lvl] + '</span></li>'; }).join('') +
+        '</ul></div>';
+    }).join('');
+  }
+
+  var last = null;
+  function showResult(){
+    var r = compute(), N = nextStep(r); last = r;
+    var bel = f.bel, belStat = BELIEF_STAT[bel];
+    var lowKey = r.prof.k === 'ok' ? 'ok' : (r.prof.k === 'luck' ? 'luck' : r.low), LT = LOWEST_TXT[lowKey];
+    var note;
+    if (r.prof.k === 'ok') note = 'Lo que te preocupa no está en tus prácticas. Puede estar en otro lado.';
+    else if (r.prof.k === 'luck') note = (belStat === 'e' ? 'Una plática para prender al equipo no va a alcanzar. ' : '') + 'Conviene instalar el método completo, en orden, en lugar de atacar una sola cosa.';
+    else if (belStat === r.low) note = 'Le atinaste. Ahora ya sabes qué práctica falta.';
+    else if (belStat === 'e') note = 'Una plática para prender al equipo no va a resolver esto. La energía dura hasta el miércoles si nada la sostiene.';
+    else if (bel === 'No sé') note = 'Ahora ya sabes por dónde empezar.';
+    else note = 'Vale la pena empezar por donde salió más bajo, no por donde lo sentías.';
+
     res.innerHTML =
-      '<div class="verdict ' + r.v + '"><span class="v-chip ' + r.v + '">' + V.chip + '</span><h2>' + V.h + '</h2><p>' + V.p + '</p></div>' +
-      '<div class="res-grid">' +
-        '<div class="res-box"><h3>Tu mapa de ventas</h3><ol class="map">' + rows + '</ol></div>' +
-        '<div class="res-box"><h3>' + (r.v === 'green' ? 'Lo que vale la pena vigilar' : 'Tus fugas principales') + '</h3><ol class="leaks">' + leaks + '</ol></div>' +
+      '<div class="rcard ' + r.prof.k + '">' +
+        '<div class="rc-top"><span class="rc-k">Tu equipo hoy</span><span class="rc-b">Scanner de Ventas · arewá</span></div>' +
+        '<div class="rc-head">' + ico(r.prof.icon, 'rc-ico') + '<div><h2>' + r.prof.name + '</h2><p>' + r.prof.line + '</p></div></div>' +
+        '<ol class="stats">' + statRows(r, 0) + '</ol>' +
+        (r.dep ? '<div class="seal">' + ico('jenga') + '<div><b>' + r.dep.h + '</b><span>' + r.dep.p + '</span></div></div>' : '') +
+        '<div class="rc-acts"><button class="btn btn-y" type="button" id="sx-card">Guardar mi tarjeta</button><span class="rc-tip">Para compartirla con tu socio o tu gerente.</span></div>' +
       '</div>' +
-      '<div class="res-cta"><div><h3>' + (r.v === 'green' ? 'Busquemos dónde sí conviene invertir' : 'Hablemos de tu resultado') + '</h3><p>' + (r.v === 'green' ? 'Mándanos tu resultado y te proponemos por dónde empezar el Diagnóstico.' : 'Mándanos tu resultado por WhatsApp y llegamos a la conversación sabiendo dónde está la fuga.') + '</p></div>' +
-        '<div class="row2"><div class="f"><label for="sx-n">Tu nombre <small>(opcional)</small></label><input id="sx-n" type="text" autocomplete="name"></div>' +
-        '<div class="f"><label for="sx-e">Empresa <small>(opcional)</small></label><input id="sx-e" type="text" autocomplete="organization"></div></div>' +
+      '<div class="res-box gap"><h3>Lo que creías y lo que salió</h3>' +
+        '<div class="gap-grid"><div class="g-col"><small>Lo que creías</small><p>' + (BELIEF_TXT[bel] || '') + '</p></div>' +
+        '<span class="g-arr" aria-hidden="true">→</span>' +
+        '<div class="g-col hit"><small>Lo que salió</small><p>' + LT.h + '</p><span>' + LT.p + '</span></div></div>' +
+        '<p class="g-note">' + note + '</p>' +
+        (r.mk ? '<p class="g-mk"><span>Tu marketing</span>' + r.mk + '</p>' : '') +
+      '</div>' +
+      '<div class="res-box"><h3>Tu mapa de prácticas</h3><p class="mg-legend"><span class="green">Instalado</span><span class="amber">A medias</span><span class="red">No existe</span></p><div class="mgrid">' + mapHTML(r) + '</div></div>' +
+      '<div class="res-cta"><div><p class="rc-k k2">' + N.k + '</p><h3>' + N.h + '</h3><p>' + N.p + '</p>' + N.list + '</div>' +
+        '<div class="row3"><div class="f"><label for="sx-n">Tu nombre <small>(opcional)</small></label><input id="sx-n" type="text" autocomplete="name"></div>' +
+        '<div class="f"><label for="sx-e">Empresa <small>(opcional)</small></label><input id="sx-e" type="text" autocomplete="organization"></div>' +
+        '<div class="f"><label for="sx-g">Giro <small>(opcional)</small></label><input id="sx-g" type="text" placeholder="Ej. agencia de autos"></div></div>' +
         '<div class="row2"><a class="btn btn-y" id="sx-wa" href="' + WA + '" target="_blank" rel="noopener">Mandar mi resultado por WhatsApp</a>' +
-        '<a class="btn btn-dark" href="../contacto.html#' + V.href + '">' + (r.v === 'green' ? 'Agendar mi Diagnóstico' : 'Agendar una conversación') + ' →</a></div>' +
-        (r.v === 'green' ? '<p class="res-link"><a class="tlink" href="diagnostico-arewa.html">Conoce el Diagnóstico arewá</a></p>' : '<p class="res-link"><a class="tlink" href="fox-training.html#oferta">Ver la oferta completa de FOX</a></p>') +
+        '<a class="btn btn-dark" href="../contacto.html#' + N.anchor + '">' + N.btn + ' →</a></div>' +
+        '<p class="res-link">' + N.link + '</p>' +
         '<button class="sx-again" type="button" id="sx-again">Repetir el Scanner</button></div>';
+
     function msg(){
-      var n = document.getElementById('sx-n').value.trim(), co = document.getElementById('sx-e').value.trim();
-      var lines = ['Hola, hice el Scanner de Ventas de arewá.'];
-      if (n || co) lines.push((n ? 'Soy ' + n : 'Escribo') + (co ? ', de ' + co : '') + '.');
-      lines.push('Resultado: ' + V.h);
-      r.axes.forEach(function(x){ lines.push('· ' + x.ax.name + ': ' + LV[x.lvl] + ' (' + x.n + ' de 5)'); });
-      if (r.top.length) { lines.push('Fugas principales:'); r.top.forEach(function(x){ lines.push('· ' + x.l.replace(/&[^;]+;/g, function(m){ var t = document.createElement('textarea'); t.innerHTML = m; return t.value; })); }); }
-      lines.push('Me interesa platicar sobre ' + V.prog + '.');
-      return lines.join('\n');
+      var n = document.getElementById('sx-n').value.trim(), co = document.getElementById('sx-e').value.trim(), g = document.getElementById('sx-g').value.trim();
+      var L = ['Hola, hice el Scanner de Ventas de arewá.'];
+      if (n || co) L.push((n ? 'Soy ' + n : 'Escribo') + (co ? ', de ' + co : '') + (g ? ' (' + g + ')' : '') + '.');
+      else if (g) L.push('Giro: ' + g + '.');
+      L.push('Asesores: ' + f.n + ' · Marketing que trae prospectos: ' + f.mk + ' · Quién cierra más: ' + f.who + '.');
+      L.push('Mi equipo hoy: ' + r.prof.name + '.');
+      L.push(ORDER.map(function(k){ return STATS[k].name + ' ' + r.stats[k].p; }).join(' · '));
+      if (r.dep) L.push(r.dep.h);
+      L.push({ 'Ganas': 'Creía que a mi equipo le faltaban ganas.', 'Saber vender': 'Creía que a mi equipo le faltaba saber vender.', 'Constancia y orden': 'Creía que a mi equipo le faltaban constancia y orden.', 'No sé': 'No tenía claro qué le faltaba a mi equipo.' }[bel] || '');
+      L.push(N.wa);
+      L.push('Me interesa platicar sobre ' + N.prog + '.');
+      return L.join('\n');
     }
     var wa = document.getElementById('sx-wa');
     function setWa(){ wa.href = WA + '?text=' + encodeURIComponent(msg()); }
-    setWa(); res.addEventListener('input', setWa);
-    document.getElementById('sx-again').addEventListener('click', function(){ ans = {}; step = 0; res.hidden = true; res.innerHTML = ''; sq.hidden = false; renderStep(); scrollTo(sq); });
-    sq.hidden = true; res.hidden = false; scrollTo(res);
+    setWa(); res.oninput = setWa;
+    document.getElementById('sx-again').addEventListener('click', function(){ f = {}; ans = {}; step = 0; res.hidden = true; res.innerHTML = ''; sq.hidden = false; renderStep(); goTo(sq); });
+    document.getElementById('sx-card').addEventListener('click', function(){ saveCard(r, this); });
+    sq.hidden = true; res.hidden = false; goTo(res);
   }
+
+  // ---------------------------------------------------------------- tarjeta como imagen
+  var COL = { y: '#FFCF00', w: '#FFFFFF', c: '#F3EFE7', m: '#B9B3A7', bg: '#111110', bg2: '#1B1A18', red: '#E5484D', amber: '#F5A524', green: '#2FA36B' };
+  function svgImage(name, color){
+    var tmp = document.createElement('div'); tmp.innerHTML = IC[name] || ''; var svg = tmp.firstChild;
+    if (!svg) return Promise.resolve(null);
+    svg.setAttribute('xmlns', 'http://www.w3.org/2000/svg'); svg.setAttribute('width', '256'); svg.setAttribute('height', '256');
+    Array.prototype.forEach.call(svg.querySelectorAll('*'), function(el){
+      var c = el.getAttribute('class') || '';
+      if (/ic-line/.test(c)) { el.setAttribute('fill', 'none'); el.setAttribute('stroke', /ic-ys/.test(c) ? COL.y : color); el.setAttribute('stroke-width', /hd/.test(c) ? '6' : '2.2'); el.setAttribute('stroke-linecap', 'round'); el.setAttribute('stroke-linejoin', 'round'); }
+      if (/ic-y\b/.test(c) && !/ic-ys/.test(c)) el.setAttribute('fill', COL.y);
+      if (/ic-c/.test(c)) el.setAttribute('fill', color);
+      if (/ic-fan/.test(c)) { el.setAttribute('fill', COL.y); el.setAttribute('opacity', '.28'); }
+      if (/soft/.test(c)) el.setAttribute('opacity', '.45');
+      if (/bolt-f/.test(c)) el.setAttribute('opacity', '1');
+      if (/zz/.test(c)) { el.removeAttribute('pathLength'); }
+    });
+    var url = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(new XMLSerializer().serializeToString(svg));
+    return new Promise(function(ok){ var im = new Image(); im.onload = function(){ ok(im); }; im.onerror = function(){ ok(null); }; im.src = url; });
+  }
+  function loadImg(src){ return new Promise(function(ok){ var im = new Image(); im.onload = function(){ ok(im); }; im.onerror = function(){ ok(null); }; im.src = src; }); }
+  function wrap(ctx, text, maxW){
+    var words = text.split(' '), lines = [], cur = '';
+    words.forEach(function(w){ var t = cur ? cur + ' ' + w : w; if (ctx.measureText(t).width > maxW && cur) { lines.push(cur); cur = w; } else cur = t; });
+    if (cur) lines.push(cur); return lines;
+  }
+  function rr(ctx, x, y, w, h, r){ ctx.beginPath(); ctx.moveTo(x + r, y); ctx.arcTo(x + w, y, x + w, y + h, r); ctx.arcTo(x + w, y + h, x, y + h, r); ctx.arcTo(x, y + h, x, y, r); ctx.arcTo(x, y, x + w, y, r); ctx.closePath(); }
+  function saveCard(r, btn){
+    var W = 1080, H = 1350, P = 84;
+    var cv = document.createElement('canvas'); cv.width = W; cv.height = H;
+    var ctx = cv.getContext('2d');
+    var label = btn.textContent; btn.textContent = 'Preparando…'; btn.disabled = true;
+    var fonts = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
+    Promise.all([fonts, svgImage(r.prof.icon, COL.w), loadImg('../assets/arewa-logo.png'), svgImage('jenga', COL.w)].concat(ORDER.map(function(k){ return svgImage(STATS[k].icon, COL.w); }))).then(function(a){
+      var icon = a[1], logo = a[2], jenga = a[3], sIc = a.slice(4);
+      ctx.fillStyle = COL.bg; ctx.fillRect(0, 0, W, H);
+      var g = ctx.createRadialGradient(W * .85, H * .1, 10, W * .85, H * .1, W * .8); g.addColorStop(0, 'rgba(255,207,0,.16)'); g.addColorStop(1, 'rgba(255,207,0,0)');
+      ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+      var y = P;
+      if (logo) ctx.drawImage(logo, P, y, 200, 200 * logo.height / logo.width);
+      ctx.textBaseline = 'alphabetic'; ctx.textAlign = 'right'; ctx.fillStyle = COL.m; ctx.font = '600 26px Poppins, Arial, sans-serif';
+      ctx.fillText('Scanner de Ventas', W - P, y + 34);
+      ctx.textAlign = 'left';
+      y += 150;
+      ctx.fillStyle = COL.y; ctx.font = '700 28px Poppins, Arial, sans-serif'; ctx.fillText('TU EQUIPO HOY', P, y);
+      y += 36;
+      if (icon) ctx.drawImage(icon, P - 10, y, 190, 190);
+      ctx.fillStyle = COL.w; ctx.font = '800 76px Poppins, Arial, sans-serif';
+      var nl = wrap(ctx, r.prof.name, W - P * 2 - 210), ty = y + 80;
+      nl.forEach(function(t, k){ ctx.fillText(t, P + 210, ty + k * 82); });
+      ty += (nl.length - 1) * 82 + 56;
+      ctx.fillStyle = '#DAD5CC'; ctx.font = '400 32px Poppins, Arial, sans-serif';
+      wrap(ctx, r.prof.line, W - P * 2 - 210).forEach(function(t, k){ ctx.fillText(t, P + 210, ty + k * 44); });
+      y = Math.max(y + 230, ty + 70);
+      ORDER.forEach(function(k, j){
+        var x = r.stats[k], cy = y + j * 128;
+        if (sIc[j]) ctx.drawImage(sIc[j], P - 4, cy - 6, 64, 64);
+        ctx.fillStyle = COL.w; ctx.font = '700 38px Poppins, Arial, sans-serif'; ctx.fillText(STATS[k].name, P + 82, cy + 38);
+        ctx.textAlign = 'right'; ctx.font = '800 54px Poppins, Arial, sans-serif'; ctx.fillText(String(x.p), W - P, cy + 44); ctx.textAlign = 'left';
+        var bx = P + 82, bw = W - P * 2 - 82 - 120, by = cy + 64;
+        ctx.fillStyle = '#34322E'; rr(ctx, bx, by, bw, 16, 8); ctx.fill();
+        ctx.fillStyle = COL[x.lvl]; rr(ctx, bx, by, Math.max(16, bw * x.p / 100), 16, 8); ctx.fill();
+      });
+      y += 3 * 128 + 10;
+      if (r.dep) {
+        var TW = W - P * 2 - 180;
+        ctx.font = '700 34px Poppins, Arial, sans-serif'; var dl = wrap(ctx, r.dep.h, TW).slice(0, 2);
+        ctx.font = '400 26px Poppins, Arial, sans-serif'; var pl = wrap(ctx, r.dep.p, TW).slice(0, 2);
+        var bh = Math.max(150, 52 + dl.length * 42 + pl.length * 34 + 10);
+        ctx.fillStyle = COL.bg2; rr(ctx, P, y, W - P * 2, bh, 22); ctx.fill();
+        ctx.strokeStyle = COL.y; ctx.lineWidth = 2; rr(ctx, P, y, W - P * 2, bh, 22); ctx.stroke();
+        if (jenga) ctx.drawImage(jenga, P + 24, y + (bh - 104) / 2, 104, 104);
+        ctx.fillStyle = COL.w; ctx.font = '700 34px Poppins, Arial, sans-serif';
+        dl.forEach(function(t, k){ ctx.fillText(t, P + 150, y + 62 + k * 42); });
+        ctx.fillStyle = COL.m; ctx.font = '400 26px Poppins, Arial, sans-serif';
+        pl.forEach(function(t, k){ ctx.fillText(t, P + 150, y + 62 + dl.length * 42 + k * 34); });
+      }
+      ctx.fillStyle = COL.m; ctx.font = '500 26px Poppins, Arial, sans-serif';
+      ctx.fillText('Haz el tuyo en arewamx.com/programas/scanner-ventas', P, H - P + 10);
+      ctx.fillStyle = COL.y; ctx.fillRect(0, H - 14, W, 14);
+      cv.toBlob(function(blob){
+        btn.textContent = label; btn.disabled = false;
+        if (!blob) return;
+        var name = 'scanner-ventas-arewa.png';
+        var file = window.File ? new File([blob], name, { type: 'image/png' }) : null;
+        if (file && navigator.canShare && navigator.canShare({ files: [file] }) && /Mobi|Android|iPhone|iPad/i.test(navigator.userAgent)) {
+          navigator.share({ files: [file], title: 'Mi equipo hoy: ' + r.prof.name }).catch(function(){});
+          return;
+        }
+        var a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name;
+        document.body.appendChild(a); a.click(); setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 1500);
+      }, 'image/png');
+    });
+  }
+
   renderStep();
 })();
-
 </script>
 <script>
 (function(){
